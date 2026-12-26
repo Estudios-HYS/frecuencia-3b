@@ -1,0 +1,2115 @@
+{
+  "id": "frecuencia3b_cap03",
+  "seriesTitle": "La frecuencia del 3B",
+  "episodeNumber": 3,
+  "title": "La última puerta",
+  "synopsis": "La tarde del día después, la megafonía vuelve a sonar con las cinco notas enteras. Dani, Mara y Hugo, y también Alba, vuelven al cuarto piso para abrir la última puerta y cerrar el bucle de 1996, donde nadie debería quedarse atrás.",
+  "dedication": "Series interactivas en audio",
+  "characters": {
+    "narrador": {
+      "name": "Narradora",
+      "role": "narradora",
+      "voicePitch": 0.9,
+      "voiceRate": 0.95
+    },
+    "dani": {
+      "name": "Dani",
+      "role": "protagonista, 16 años, oído excepcional",
+      "voicePitch": 1.15,
+      "voiceRate": 1
+    },
+    "mara": {
+      "name": "Mara",
+      "role": "mejor amiga de Dani, presenta el pódcast Ecos de Pasillo",
+      "voicePitch": 1.4,
+      "voiceRate": 1.15
+    },
+    "hugo": {
+      "name": "Hugo",
+      "role": "alumno nuevo, callado y misterioso; uno de los que salieron en 1996",
+      "voicePitch": 0.7,
+      "voiceRate": 0.88
+    },
+    "voz": {
+      "name": "La voz",
+      "role": "Alba Ríos y las voces de la megafonía",
+      "voicePitch": 0.5,
+      "voiceRate": 0.8
+    }
+  },
+  "startScene": "c3_s01_despues",
+  "scenes": {
+    "c3_s01_despues": {
+      "id": "c3_s01_despues",
+      "title": "Lo que quedó arriba",
+      "ambience": "Tarde del instituto, lluvia en los ventanales, pasillo casi vacío",
+      "sound": {
+        "apertura": "intercom_estatica",
+        "ambiente": [
+          "lluvia_instituto"
+        ],
+        "campanilla_decision": true,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "narrador",
+          "text": "Cae la tarde sobre el IES Santa Lucía, y la lluvia sigue sin parar.",
+          "audio": "audio/c3_s01_despues_00.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "lluvia_instituto",
+              "tipo": "sfx",
+              "nota": "Lluvia continua, presente en la mezcla"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Tú eres Dani. Esta mañana subiste al cuarto piso y oíste las cinco notas. Lo que pasó allí arriba depende de lo que decidiste.",
+          "audio": "audio/c3_s01_despues_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "El instituto se vacía. Las taquillas se cierran. Pero tú no te vas, porque sabes que algo sigue abierto.",
+          "audio": "audio/c3_s01_despues_02.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "pasillo_pasos",
+              "tipo": "sfx",
+              "nota": "Pasos de alumnos que se marchan"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "En el techo, un chasquido. La megafonía vieja se enciende, solo para ti.",
+          "audio": "audio/c3_s01_despues_03.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "intercom_estatica",
+              "tipo": "sfx",
+              "nota": "Relé y estática de la megafonía"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Cinco notas. Esta vez enteras. Muy despacio, como una despedida.",
+          "audio": "audio/c3_s01_despues_04.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Las cinco notas enteras, lentas, por la megafonía"
+            }
+          ]
+        },
+        {
+          "speaker": "mara",
+          "text": "Dani. Dime que has oído eso.",
+          "audio": "audio/c3_s01_despues_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Lo he oído. Y esta vez no haré como si nada.",
+          "audio": "audio/c3_s01_despues_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Yo tampoco. Pero dime: ¿cómo acabó esta mañana, allí arriba?",
+          "audio": "audio/c3_s01_despues_07.mp3",
+          "pauseMs": 450,
+          "haptic": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "c3_c0_nota",
+          "label": "Canté la quinta nota y saqué a Hugo, pero Alba se quedó",
+          "voiceHint": "Di uno si cantaste la quinta nota y Alba se quedó",
+          "next": "c3_s02a_nota",
+          "setFlag": "ayer_final_nota"
+        },
+        {
+          "id": "c3_c0_nombre",
+          "label": "Dijimos el nombre de Hugo, pero mi nombre desapareció de la lista",
+          "voiceHint": "Di dos si dijisteis el nombre de Hugo y desapareció el tuyo",
+          "next": "c3_s02b_nombre",
+          "setFlag": "ayer_final_nombre"
+        },
+        {
+          "id": "c3_c0_trato",
+          "label": "Acepté el trato y me quedé en el cuarto piso",
+          "voiceHint": "Di tres si aceptaste el trato y te quedaste",
+          "next": "c3_s02c_trato",
+          "setFlag": "ayer_final_trato"
+        }
+      ],
+      "next": null,
+      "ending": null
+    },
+    "c3_s02a_nota": {
+      "id": "c3_s02a_nota",
+      "title": "La nota de voz",
+      "ambience": "Pasillo de taquillas al final de la tarde, lluvia, vibración de móvil",
+      "sound": {
+        "apertura": "vibracion_movil",
+        "ambiente": [
+          "lluvia_instituto"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": false
+      },
+      "lines": [
+        {
+          "speaker": "dani",
+          "text": "Esta mañana canté la quinta nota y Hugo salió. Pero luego me llegó una nota de voz.",
+          "audio": "audio/c3_s02a_nota_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Pones el móvil entre las dos y Mara acerca la oreja.",
+          "audio": "audio/c3_s02a_nota_01.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "vibracion_movil",
+              "tipo": "sfx",
+              "nota": "El móvil vibra al abrirse la nota de voz"
+            }
+          ]
+        },
+        {
+          "speaker": "voz",
+          "text": "Gracias por devolverle el nombre, Dani. Ahora escucha bien. La quinta nota era la mía. Y alguien tiene que cantarla desde dentro.",
+          "audio": "audio/c3_s02a_nota_02.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "filtro_movil",
+              "tipo": "tratamiento",
+              "nota": "Voz de Alba a través del altavoz del móvil"
+            }
+          ],
+          "fx": "movil"
+        },
+        {
+          "speaker": "mara",
+          "text": "O sea, que para salvar a Hugo, Alba ocupó su sitio. Otra vez.",
+          "audio": "audio/c3_s02a_nota_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Otra vez. Lleva treinta años pagando por todos.",
+          "audio": "audio/c3_s02a_nota_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Unos pasos tranquilos se acercan. Los reconocerías entre mil.",
+          "audio": "audio/c3_s02a_nota_05.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "pasillo_pasos",
+              "tipo": "sfx",
+              "nota": "Pasos de Hugo"
+            }
+          ]
+        },
+        {
+          "speaker": "hugo",
+          "text": "Yo también la oigo cantar desde que salí. Muy bajito, como si no quisiera preocuparnos.",
+          "audio": "audio/c3_s02a_nota_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Hugo. ¿Estás bien?",
+          "audio": "audio/c3_s02a_nota_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Me acuerdo de todo, gracias a ti. Pero no pienso quedarme con su sitio.",
+          "audio": "audio/c3_s02a_nota_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Pues ya somos tres. Esta vez subimos a por ella.",
+          "audio": "audio/c3_s02a_nota_09.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        }
+      ],
+      "choices": [],
+      "next": "c3_s03_plan",
+      "ending": null
+    },
+    "c3_s02b_nombre": {
+      "id": "c3_s02b_nombre",
+      "title": "El hueco en la lista",
+      "ambience": "Aula de primero B a última hora, sillas, lluvia en los cristales",
+      "sound": {
+        "apertura": "timbre_instituto",
+        "ambiente": [
+          "lluvia_instituto"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": false
+      },
+      "lines": [
+        {
+          "speaker": "dani",
+          "text": "Esta mañana dijimos el nombre de Hugo hasta sacarlo. Y volvió a la lista.",
+          "audio": "audio/c3_s02b_nombre_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Pero luego te leí la lista. Y donde ponía tu nombre, había un hueco.",
+          "audio": "audio/c3_s02b_nombre_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Lo has notado todo el día. La profesora no te ha preguntado ni una vez.",
+          "audio": "audio/c3_s02b_nombre_02.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Dos chicas pasan a tu lado hablando. Ninguna te mira, como si atravesaran un hueco.",
+          "audio": "audio/c3_s02b_nombre_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Me están olvidando, Mara. Poco a poco.",
+          "audio": "audio/c3_s02b_nombre_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Pues yo no. Yo digo tu nombre cada cinco minutos, por si acaso. Dani. Dani. Dani.",
+          "audio": "audio/c3_s02b_nombre_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "No pares. Por favor.",
+          "audio": "audio/c3_s02b_nombre_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "No va a parar. Y yo tampoco.",
+          "audio": "audio/c3_s02b_nombre_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Hugo está en la puerta del aula, con ojeras, pero está aquí. Y se acuerda de ti.",
+          "audio": "audio/c3_s02b_nombre_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Él se cobró tu nombre porque le quitamos el mío. Y Alba sigue arriba, llamándonos.",
+          "audio": "audio/c3_s02b_nombre_09.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        }
+      ],
+      "choices": [],
+      "next": "c3_s03_plan",
+      "ending": null
+    },
+    "c3_s02c_trato": {
+      "id": "c3_s02c_trato",
+      "title": "Dentro, donde nunca llueve",
+      "ambience": "Cuarto piso, silencio enorme, zumbido grave, goteo lejano",
+      "sound": {
+        "apertura": "tension_suspense",
+        "ambiente": [
+          "tension_suspense",
+          "goteo_cubo"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "narrador",
+          "text": "Aceptaste el trato. La puerta se cerró detrás de ti. Y aquí dentro no llueve nunca.",
+          "audio": "audio/c3_s02c_trato_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "A tu lado, Alba, con el uniforme de hace treinta años y el walkman al cuello.",
+          "audio": "audio/c3_s02c_trato_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Has sido muy valiente, Dani. Nadie se quedaba por otro desde mí.",
+          "audio": "audio/c3_s02c_trato_02.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "dani",
+          "text": "No pienso quedarme para siempre. Dijiste que había una salida.",
+          "audio": "audio/c3_s02c_trato_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "La hay. Detrás de la última puerta. Pero solo se abre si alguien de fuera dice tu nombre.",
+          "audio": "audio/c3_s02c_trato_04.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "narrador",
+          "text": "A través de la puerta, muy lejos, oyes a Mara y a Hugo buscándote.",
+          "audio": "audio/c3_s02c_trato_05.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "puerta_3b",
+              "tipo": "sfx",
+              "nota": "Golpes suaves al otro lado de la puerta"
+            }
+          ]
+        },
+        {
+          "speaker": "mara",
+          "text": "¡Dani! ¡Dani, contesta! ¡Sabemos que estás ahí!",
+          "audio": "audio/c3_s02c_trato_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "No grites. Él escucha los nombres. Hay que decirlo bien, cuando llegue el momento.",
+          "audio": "audio/c3_s02c_trato_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Pasan las horas, o quizá minutos. Aquí dentro el tiempo no hace ruido.",
+          "audio": "audio/c3_s02c_trato_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Ya es por la tarde. Ellos van a volver a subir. Los esperaremos junto a la última puerta.",
+          "audio": "audio/c3_s02c_trato_09.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Cinco notas lejanas, desde abajo"
+            }
+          ],
+          "fx": "persona"
+        }
+      ],
+      "choices": [],
+      "next": "c3_s03_plan",
+      "ending": null
+    },
+    "c3_s03_plan": {
+      "id": "c3_s03_plan",
+      "title": "Tres formas de volver",
+      "ambience": "Escalera norte, cadena rota en el suelo, lluvia en la claraboya",
+      "sound": {
+        "apertura": "cadena",
+        "ambiente": [
+          "lluvia_instituto"
+        ],
+        "campanilla_decision": true,
+        "motivo_5_notas": false
+      },
+      "lines": [
+        {
+          "speaker": "narrador",
+          "text": "Al final, todos los caminos llevan a la escalera norte, con la cadena rota en el suelo.",
+          "audio": "audio/c3_s03_plan_00.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "cadena",
+              "tipo": "sfx",
+              "nota": "La cadena rota arrastrada con el pie"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Mara saca una hoja doblada, amarilla por los bordes.",
+          "audio": "audio/c3_s03_plan_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Estaba en un anuario del noventa y seis. Una foto del 3B, con algo escrito detrás.",
+          "audio": "audio/c3_s03_plan_02.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Mara te lo lee: Si algún día alguien me oye, que sepa que no me perdí. Me quedé, para que salieran los demás. Alba.",
+          "audio": "audio/c3_s03_plan_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Se quedó para que salieran los demás.",
+          "audio": "audio/c3_s03_plan_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "En el noventa y seis, la tormenta dejó a varios alumnos encerrados arriba. Él los quería a todos. Alba cantó la quinta nota, y él la cogió solo a ella.",
+          "audio": "audio/c3_s03_plan_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Y desde entonces, el cuarto piso siempre busca a alguien que se quede.",
+          "audio": "audio/c3_s03_plan_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Hasta que alguien cante la canción entera sin dejar a nadie dentro.",
+          "audio": "audio/c3_s03_plan_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Desde arriba baja un goteo. Una gota cada dos segundos. Exactos.",
+          "audio": "audio/c3_s03_plan_08.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "goteo_cubo",
+              "tipo": "sfx",
+              "nota": "Goteo desde el cuarto piso"
+            }
+          ]
+        },
+        {
+          "speaker": "dani",
+          "text": "Pues va a pasar hoy. ¿Por dónde subimos?",
+          "audio": "audio/c3_s03_plan_09.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Hay dos caminos: el aula de música, donde está la partitura, o el aula 3B, donde empezó todo.",
+          "audio": "audio/c3_s03_plan_10.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "c3_c1_musica",
+          "label": "Subir por el aula de música",
+          "voiceHint": "Di uno para subir por el aula de música",
+          "next": "c3_s04a_musica",
+          "setFlag": "subio_por_musica"
+        },
+        {
+          "id": "c3_c1_3b",
+          "label": "Volver al aula 3B",
+          "voiceHint": "Di dos para volver al aula 3B",
+          "next": "c3_s04b_3b",
+          "setFlag": "volvio_al_3b"
+        }
+      ],
+      "next": null,
+      "ending": null
+    },
+    "c3_s04a_musica": {
+      "id": "c3_s04a_musica",
+      "title": "La partitura a cuatro manos",
+      "ambience": "Aula de música vacía, piano, lluvia contra los ventanales",
+      "sound": {
+        "apertura": "puerta_3b",
+        "ambiente": [
+          "lluvia_instituto"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "narrador",
+          "text": "El aula de música está a oscuras. El piano tiene la tapa abierta, como si os esperara.",
+          "audio": "audio/c3_s04a_musica_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "La partitura sigue aquí. Para quien me oiga.",
+          "audio": "audio/c3_s04a_musica_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Dejadme verla.",
+          "audio": "audio/c3_s04a_musica_02.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Hugo pasa los dedos por el papel y se detiene en una esquina.",
+          "audio": "audio/c3_s04a_musica_03.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "papel",
+              "tipo": "sfx",
+              "nota": "Hoja de partitura que se despliega"
+            }
+          ]
+        },
+        {
+          "speaker": "hugo",
+          "text": "Aquí abajo hay otra línea casi borrada: a cuatro manos. Una persona dentro, otra fuera.",
+          "audio": "audio/c3_s04a_musica_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "La quinta nota se canta desde dentro, y alguien contesta desde fuera.",
+          "audio": "audio/c3_s04a_musica_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Mara toca las cinco notas al piano. Esta vez suenan todas.",
+          "audio": "audio/c3_s04a_musica_06.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Las cinco notas al piano, completas"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Y desde arriba, muy lejos, alguien contesta con las mismas cinco notas.",
+          "audio": "audio/c3_s04a_musica_07.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Respuesta lejana desde el cuarto piso"
+            }
+          ]
+        },
+        {
+          "speaker": "voz",
+          "text": "Os oigo. Subid.",
+          "audio": "audio/c3_s04a_musica_08.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "lejos"
+        },
+        {
+          "speaker": "narrador",
+          "text": "Detrás del piano, la pared se ha abierto a una escalera estrecha. Doce escalones.",
+          "audio": "audio/c3_s04a_musica_09.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "puerta_3b",
+              "tipo": "sfx",
+              "nota": "La pared se abre"
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "next": "c3_s05_puertas",
+      "ending": null
+    },
+    "c3_s04b_3b": {
+      "id": "c3_s04b_3b",
+      "title": "La foto del noventa y seis",
+      "ambience": "Aula 3B, polvo, tiza, goteo, zumbido bajo el suelo",
+      "sound": {
+        "apertura": "puerta_3b",
+        "ambiente": [
+          "goteo_cubo",
+          "tension_suspense"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": false
+      },
+      "lines": [
+        {
+          "speaker": "narrador",
+          "text": "El aula 3B huele a tiza mojada. El calendario sigue en octubre de mil novecientos noventa y seis.",
+          "audio": "audio/c3_s04b_3b_00.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "puerta_3b",
+              "tipo": "sfx",
+              "nota": "La puerta del 3B"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "En la pizarra hay una frase nueva.",
+          "audio": "audio/c3_s04b_3b_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "La leo. Nadie sale solo. Alba.",
+          "audio": "audio/c3_s04b_3b_02.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "En la mesa del profesor hay algo. Una foto.",
+          "audio": "audio/c3_s04b_3b_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Es la clase del 3B, treinta años más joven.",
+          "audio": "audio/c3_s04b_3b_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Están todos en la puerta del instituto. Y en medio, una chica con un walkman. Es Alba.",
+          "audio": "audio/c3_s04b_3b_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Y detrás de ella, un poco apartado, hay un chico. Ese soy yo.",
+          "audio": "audio/c3_s04b_3b_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "¿Tú estabas en el noventa y seis?",
+          "audio": "audio/c3_s04b_3b_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Yo era uno de los encerrados aquella tarde. Alba cantó para que saliéramos. Salí, y olvidé durante treinta años. Hasta que volví este curso, sin saber por qué.",
+          "audio": "audio/c3_s04b_3b_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Bajo las baldosas, el zumbido grave se mueve. Os ha oído.",
+          "audio": "audio/c3_s04b_3b_09.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "tension_suspense",
+              "tipo": "sfx",
+              "nota": "El zumbido bajo el suelo"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Al fondo, el armario está entreabierto. Detrás, unos escalones suben.",
+          "audio": "audio/c3_s04b_3b_10.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "puerta_3b",
+              "tipo": "sfx",
+              "nota": "Armario que se abre"
+            }
+          ]
+        }
+      ],
+      "choices": [],
+      "next": "c3_s05_puertas",
+      "ending": null
+    },
+    "c3_s05_puertas": {
+      "id": "c3_s05_puertas",
+      "title": "Las puertas de los nombres",
+      "ambience": "Cuarto piso imposible, eco enorme, susurros, zumbido grave",
+      "sound": {
+        "apertura": "tension_suspense",
+        "ambiente": [
+          "tension_suspense"
+        ],
+        "campanilla_decision": true,
+        "motivo_5_notas": false
+      },
+      "lines": [
+        {
+          "speaker": "narrador",
+          "text": "El cuarto piso es el mismo pasillo imposible, con puertas y placas de nombres a los lados.",
+          "audio": "audio/c3_s05_puertas_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Pero hoy muchas placas están lisas, como si los nombres se borraran deprisa.",
+          "audio": "audio/c3_s05_puertas_01.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "pasillo_pasos",
+              "tipo": "sfx",
+              "nota": "Pasos por el pasillo del cuarto piso"
+            }
+          ]
+        },
+        {
+          "speaker": "mara",
+          "text": "Esta mañana se leían. Hoy hay huecos.",
+          "audio": "audio/c3_s05_puertas_02.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Él tiene prisa. Sabe que hemos vuelto.",
+          "audio": "audio/c3_s05_puertas_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Cierras los ojos. Detrás de cada puerta, un nombre susurrado. Pero hoy son menos, y más débiles.",
+          "audio": "audio/c3_s05_puertas_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Al fondo, junto a la última puerta, una chica con el uniforme de hace treinta años.",
+          "audio": "audio/c3_s05_puertas_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Hola otra vez. Sabía que volveríais.",
+          "audio": "audio/c3_s05_puertas_06.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "hugo",
+          "text": "Alba.",
+          "audio": "audio/c3_s05_puertas_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Hugo. Conseguiste salir. Esta vez no hace falta que se quede nadie, ¿vale?",
+          "audio": "audio/c3_s05_puertas_08.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "dani",
+          "text": "Nadie. Te lo prometo.",
+          "audio": "audio/c3_s05_puertas_09.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Alba sonríe. Pero la última puerta sigue cerrada, y bajo el suelo el zumbido empieza a hablar.",
+          "audio": "audio/c3_s05_puertas_10.mp3",
+          "pauseMs": 450,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "tension_suspense",
+              "tipo": "sfx",
+              "nota": "El zumbido sube hasta hacerse voz"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "c3_c2_escuchar",
+          "label": "Escuchar a Alba: ella sabe cómo se canta desde dentro",
+          "voiceHint": "Di uno para escuchar a Alba",
+          "next": "c3_s06a_alba",
+          "setFlag": "escucho_a_alba"
+        },
+        {
+          "id": "c3_c2_zumbido",
+          "label": "Escuchar al zumbido: quiere proponeros un último trato",
+          "voiceHint": "Di dos para escuchar al zumbido",
+          "next": "c3_s06b_zumbido",
+          "setFlag": "escucho_al_zumbido"
+        }
+      ],
+      "next": null,
+      "ending": null
+    },
+    "c3_s06a_alba": {
+      "id": "c3_s06a_alba",
+      "title": "Lo que Alba guardaba",
+      "ambience": "Junto a la última puerta, susurros suaves, cinta que gira",
+      "sound": {
+        "apertura": "cinta_casete",
+        "ambiente": [
+          "tension_suspense"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "dani",
+          "text": "Alba. Antes de nada, quiero oírte a ti.",
+          "audio": "audio/c3_s06a_alba_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Entonces escucha. Nadie me lo ha preguntado nunca.",
+          "audio": "audio/c3_s06a_alba_01.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "narrador",
+          "text": "Alba se sienta de espaldas a la última puerta, y os sentáis con ella.",
+          "audio": "audio/c3_s06a_alba_02.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Aquella tarde tenía mucho miedo. Pero oí llorar a los demás y pensé que alguien tenía que quedarse. Y yo sabía cantar.",
+          "audio": "audio/c3_s06a_alba_03.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "voz",
+          "text": "Canté las cinco notas. Él me cogió a mí. Los demás salieron. Y me olvidaron. Así funciona.",
+          "audio": "audio/c3_s06a_alba_04.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "mara",
+          "text": "Treinta años sola.",
+          "audio": "audio/c3_s06a_alba_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "No del todo. Cada vez que alguien oía la canción, yo sabía que seguía existiendo.",
+          "audio": "audio/c3_s06a_alba_06.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "voz",
+          "text": "A cuatro manos es así: una voz dentro canta la quinta nota, y otra fuera dice el nombre de quien canta. Si suenan a la vez, la puerta se abre para todos.",
+          "audio": "audio/c3_s06a_alba_07.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Las cinco notas, muy suaves, detrás de la última puerta"
+            }
+          ],
+          "fx": "persona"
+        },
+        {
+          "speaker": "dani",
+          "text": "Dentro y fuera. A la vez.",
+          "audio": "audio/c3_s06a_alba_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Y esta vez, nadie se queda.",
+          "audio": "audio/c3_s06a_alba_09.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        }
+      ],
+      "choices": [],
+      "next": "c3_s07_ultima",
+      "ending": null
+    },
+    "c3_s06b_zumbido": {
+      "id": "c3_s06b_zumbido",
+      "title": "El último trato",
+      "ambience": "Cuarto piso, zumbido grave que habla, estática",
+      "sound": {
+        "apertura": "intercom_estatica",
+        "ambiente": [
+          "tension_suspense",
+          "intercom_estatica"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": false
+      },
+      "lines": [
+        {
+          "speaker": "narrador",
+          "text": "El zumbido sube desde el suelo hasta hacerse palabra, con muchas voces jóvenes a la vez.",
+          "audio": "audio/c3_s06b_zumbido_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Daniela. Qué bien oyes. Por eso te quiero a ti.",
+          "audio": "audio/c3_s06b_zumbido_01.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "megafonia"
+        },
+        {
+          "speaker": "dani",
+          "text": "Te he dicho que no me llames así.",
+          "audio": "audio/c3_s06b_zumbido_02.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Escucha el trato. Quédate tú, y saldrán todos. Alba y los nombres de las puertas. Una por muchos.",
+          "audio": "audio/c3_s06b_zumbido_03.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "megafonia"
+        },
+        {
+          "speaker": "mara",
+          "text": "Ni se te ocurra contestarle.",
+          "audio": "audio/c3_s06b_zumbido_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Miente a medias. Siempre deja salir a alguien y siempre se cobra un nombre.",
+          "audio": "audio/c3_s06b_zumbido_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Los que salen, olvidan. Y los que olvidan, no sufren.",
+          "audio": "audio/c3_s06b_zumbido_06.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "megafonia"
+        },
+        {
+          "speaker": "dani",
+          "text": "Yo no olvido. Y ellas tampoco. No vamos a cambiar a nadie por nadie.",
+          "audio": "audio/c3_s06b_zumbido_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "El zumbido calla un momento y baja hacia el suelo. Pero no se va.",
+          "audio": "audio/c3_s06b_zumbido_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Entonces lo perderéis todo.",
+          "audio": "audio/c3_s06b_zumbido_09.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "megafonia"
+        },
+        {
+          "speaker": "mara",
+          "text": "Eso ya lo veremos.",
+          "audio": "audio/c3_s06b_zumbido_10.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        }
+      ],
+      "choices": [],
+      "next": "c3_s07_ultima",
+      "ending": null
+    },
+    "c3_s07_ultima": {
+      "id": "c3_s07_ultima",
+      "title": "Delante de la última puerta",
+      "ambience": "Última puerta del cuarto piso, cinco notas detrás, zumbido contenido",
+      "sound": {
+        "apertura": "tension_suspense",
+        "ambiente": [
+          "tension_suspense"
+        ],
+        "campanilla_decision": true,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "narrador",
+          "text": "La última puerta es de madera oscura, sin placa ni cerradura. Solo cinco rayas grabadas a mano.",
+          "audio": "audio/c3_s07_ultima_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Detrás, las cinco notas enteras, como una caja de música al fondo de un pasillo largo.",
+          "audio": "audio/c3_s07_ultima_01.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Las cinco notas enteras detrás de la última puerta"
+            }
+          ]
+        },
+        {
+          "speaker": "voz",
+          "text": "Ahí detrás está donde el sonido vuelve. Todo lo que se ha dicho aquí vuelve ahí.",
+          "audio": "audio/c3_s07_ultima_02.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "mara",
+          "text": "¿Y el bucle? ¿Lo del noventa y seis?",
+          "audio": "audio/c3_s07_ultima_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "El bucle es esto: alguien sube, él ofrece un trato, uno se queda y los demás olvidan. Otra vez.",
+          "audio": "audio/c3_s07_ultima_04.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "hugo",
+          "text": "Entonces hay que romperlo. No cambiar a una persona por otra.",
+          "audio": "audio/c3_s07_ultima_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "La canción a cuatro manos. Una voz dentro y otra fuera, a la vez.",
+          "audio": "audio/c3_s07_ultima_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Alba pone la mano en la madera. La puerta vibra con las notas.",
+          "audio": "audio/c3_s07_ultima_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Pero antes de abrir, decidid cómo. Cuando se abra, él intentará quedarse con el último nombre que oiga.",
+          "audio": "audio/c3_s07_ultima_08.mp3",
+          "pauseMs": 450,
+          "haptic": null,
+          "fx": "persona"
+        }
+      ],
+      "choices": [
+        {
+          "id": "c3_c3_ensayar",
+          "label": "Ensayar juntos la canción antes de abrir",
+          "voiceHint": "Di uno para ensayar la canción",
+          "next": "c3_s08a_ensayo",
+          "setFlag": "ensayo_la_cancion"
+        },
+        {
+          "id": "c3_c3_grabar",
+          "label": "Grabar los nombres de todos con el móvil de Mara",
+          "voiceHint": "Di dos para grabar los nombres",
+          "next": "c3_s08b_grabar",
+          "setFlag": "grabo_los_nombres"
+        }
+      ],
+      "next": null,
+      "ending": null
+    },
+    "c3_s08a_ensayo": {
+      "id": "c3_s08a_ensayo",
+      "title": "A cuatro manos",
+      "ambience": "Delante de la última puerta, voces que cantan, eco del pasillo",
+      "sound": {
+        "apertura": "puerta_3b",
+        "ambiente": [
+          "tension_suspense"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "dani",
+          "text": "Primero la canción. Si fallamos una nota, él se cuela por el hueco.",
+          "audio": "audio/c3_s08a_ensayo_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Os colocáis delante de la puerta. Hugo cierra los ojos.",
+          "audio": "audio/c3_s08a_ensayo_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Alba empieza desde dentro. Cuatro notas. Y tú contestas desde fuera con la quinta.",
+          "audio": "audio/c3_s08a_ensayo_02.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "La canción a cuatro manos: cuatro notas y la quinta"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Al principio no encajan. La quinta llega tarde, luego pronto, luego justo a tiempo.",
+          "audio": "audio/c3_s08a_ensayo_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Otra vez. Juntos.",
+          "audio": "audio/c3_s08a_ensayo_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "A la tercera vez, las cinco notas suenan como una sola canción.",
+          "audio": "audio/c3_s08a_ensayo_05.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Las cinco notas completas, con eco de pasillo"
+            }
+          ]
+        },
+        {
+          "speaker": "mara",
+          "text": "Se me ha puesto la piel de gallina.",
+          "audio": "audio/c3_s08a_ensayo_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Así. Exactamente así.",
+          "audio": "audio/c3_s08a_ensayo_07.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "narrador",
+          "text": "La última puerta se entreabre. Por la rendija entra olor a lluvia de verdad.",
+          "audio": "audio/c3_s08a_ensayo_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        }
+      ],
+      "choices": [],
+      "next": "c3_s09_decision",
+      "ending": null
+    },
+    "c3_s08b_grabar": {
+      "id": "c3_s08b_grabar",
+      "title": "Los nombres en la grabadora",
+      "ambience": "Delante de la última puerta, pitido de grabación, susurros",
+      "sound": {
+        "apertura": "vibracion_movil",
+        "ambiente": [
+          "tension_suspense"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": false
+      },
+      "lines": [
+        {
+          "speaker": "mara",
+          "text": "Si él se come los nombres, los guardamos donde no pueda cogerlos. En mi móvil.",
+          "audio": "audio/c3_s08b_grabar_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Mara empieza a grabar.",
+          "audio": "audio/c3_s08b_grabar_01.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "vibracion_movil",
+              "tipo": "sfx",
+              "nota": "Pitido de inicio de grabación"
+            }
+          ]
+        },
+        {
+          "speaker": "mara",
+          "text": "Ecos de Pasillo. Último episodio. Vamos a decir los nombres de todos.",
+          "audio": "audio/c3_s08b_grabar_02.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Vais puerta por puerta. Mara lee las placas, y tú dices los nombres que susurran las que están lisas.",
+          "audio": "audio/c3_s08b_grabar_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Irene. Tomás. Lucía. Andrés. Sara.",
+          "audio": "audio/c3_s08b_grabar_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Cada nombre dicho en voz alta despierta un susurro detrás de su puerta.",
+          "audio": "audio/c3_s08b_grabar_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Hugo Ferrer.",
+          "audio": "audio/c3_s08b_grabar_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Alba Ríos.",
+          "audio": "audio/c3_s08b_grabar_07.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "mara",
+          "text": "Y Dani. Mi mejor amiga. Que está aquí, y que no se va a olvidar.",
+          "audio": "audio/c3_s08b_grabar_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Gracias, Mara.",
+          "audio": "audio/c3_s08b_grabar_09.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Con cada nombre, el zumbido retrocede un poco.",
+          "audio": "audio/c3_s08b_grabar_10.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        }
+      ],
+      "choices": [],
+      "next": "c3_s09_decision",
+      "ending": null
+    },
+    "c3_s09_decision": {
+      "id": "c3_s09_decision",
+      "title": "La última decisión",
+      "ambience": "La última puerta entreabierta, cinco notas, zumbido que espera",
+      "sound": {
+        "apertura": "tension_suspense",
+        "ambiente": [
+          "tension_suspense"
+        ],
+        "campanilla_decision": true,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "narrador",
+          "text": "Estáis delante de la última puerta. Alba, Hugo, Mara y tú.",
+          "audio": "audio/c3_s09_decision_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Bajo el suelo, el zumbido espera vuestra decisión.",
+          "audio": "audio/c3_s09_decision_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Hay tres maneras de terminar esto. Las tres pueden cerrar lo que empezó en el noventa y seis.",
+          "audio": "audio/c3_s09_decision_02.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "voz",
+          "text": "Una: cantar a cuatro manos y decir todos los nombres, para que salgamos todos. Es la más difícil.",
+          "audio": "audio/c3_s09_decision_03.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "voz",
+          "text": "Dos: que yo cante la quinta nota desde dentro, una última vez, y os saque a todos.",
+          "audio": "audio/c3_s09_decision_04.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "voz",
+          "text": "Tres: salir juntos ahora, mientras la puerta está abierta.",
+          "audio": "audio/c3_s09_decision_05.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "mara",
+          "text": "Dani. Esta vez también decidimos juntas. Pero la voz que él no puede copiar es la tuya.",
+          "audio": "audio/c3_s09_decision_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Lo sé.",
+          "audio": "audio/c3_s09_decision_07.mp3",
+          "pauseMs": 450,
+          "haptic": null
+        }
+      ],
+      "choices": [
+        {
+          "id": "c3_c4_todos",
+          "label": "Cantar a cuatro manos y decir todos los nombres, para que vuelvan todos",
+          "voiceHint": "Di uno para cantar a cuatro manos y que vuelvan todos",
+          "next": "c3_s10_final_todos",
+          "setFlag": "canto_a_cuatro_manos"
+        },
+        {
+          "id": "c3_c4_alba",
+          "label": "Dejar que Alba cante desde dentro una última vez para sacaros a todos",
+          "voiceHint": "Di dos para que Alba cante desde dentro",
+          "next": "c3_s11_final_alba",
+          "setFlag": "alba_canta_desde_dentro"
+        },
+        {
+          "id": "c3_c4_salir",
+          "label": "Salir juntos ahora y dejar que la canción guarde la puerta",
+          "voiceHint": "Di tres para salir juntos",
+          "next": "c3_s12_final_frecuencia",
+          "setFlag": "salieron_juntos"
+        }
+      ],
+      "next": null,
+      "ending": null
+    },
+    "c3_s10_final_todos": {
+      "id": "c3_s10_final_todos",
+      "title": "Todos vuelven",
+      "ambience": "La última puerta abierta, cinco notas completas, nombres en voz alta, lluvia",
+      "sound": {
+        "apertura": "puerta_3b",
+        "ambiente": [
+          "tension_suspense"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "dani",
+          "text": "A cuatro manos. Y todos los nombres. Nadie se queda.",
+          "audio": "audio/c3_s10_final_todos_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Alba cruza la última puerta. Tú te quedas delante, con Mara y Hugo.",
+          "audio": "audio/c3_s10_final_todos_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Cuando yo cante la quinta, di mi nombre. No antes.",
+          "audio": "audio/c3_s10_final_todos_02.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "narrador",
+          "text": "Alba canta. Cuatro notas, desde dentro. Y en el hueco de la quinta, tú contestas.",
+          "audio": "audio/c3_s10_final_todos_03.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Alba canta cuatro notas desde dentro"
+            }
+          ]
+        },
+        {
+          "speaker": "dani",
+          "text": "Alba Ríos.",
+          "audio": "audio/c3_s10_final_todos_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Y la quinta nota suena. Entera. Desde los dos lados a la vez.",
+          "audio": "audio/c3_s10_final_todos_05.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "La quinta nota desde los dos lados"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "El zumbido grita para tapar la canción, pero Hugo empieza a decir nombres.",
+          "audio": "audio/c3_s10_final_todos_06.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Irene. Tomás. Lucía. Andrés. Sara.",
+          "audio": "audio/c3_s10_final_todos_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "¡Hugo Ferrer! ¡Dani! ¡Alba Ríos!",
+          "audio": "audio/c3_s10_final_todos_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Las puertas de los lados se abren, una tras otra. De cada una sale alguien, con uniforme de otros años, como quien despierta de un sueño muy largo.",
+          "audio": "audio/c3_s10_final_todos_09.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "puerta_3b",
+              "tipo": "sfx",
+              "nota": "Las puertas se abren una tras otra"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "El zumbido se hace pequeño. Luego, nada. Por primera vez en treinta años.",
+          "audio": "audio/c3_s10_final_todos_10.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Bajáis todos juntos. En el patio os recibe una lluvia suave, de las que se acaban.",
+          "audio": "audio/c3_s10_final_todos_11.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "lluvia_instituto",
+              "tipo": "sfx",
+              "nota": "Lluvia suave en el patio"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "En la puerta, una mujer mayor espera bajo un paraguas, sin saber a quién esperaba.",
+          "audio": "audio/c3_s10_final_todos_12.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "¿Mamá?",
+          "audio": "audio/c3_s10_final_todos_13.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "narrador",
+          "text": "La mujer deja caer el paraguas y dice un nombre olvidado.",
+          "audio": "audio/c3_s10_final_todos_14.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Al día siguiente, la lista de clase está completa: tu nombre, el de Hugo y, al final, Alba Ríos. Mara llora. Esta vez, tú también.",
+          "audio": "audio/c3_s10_final_todos_15.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Ecos de Pasillo. Último episodio de verdad. Todos han vuelto.",
+          "audio": "audio/c3_s10_final_todos_16.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Todos.",
+          "audio": "audio/c3_s10_final_todos_17.mp3",
+          "pauseMs": 700,
+          "haptic": "final"
+        }
+      ],
+      "choices": [],
+      "next": null,
+      "ending": {
+        "id": "final_todos",
+        "title": "Todos vuelven",
+        "summary": "Dani y Alba cantan a cuatro manos, desde fuera y desde dentro, mientras Hugo y Mara dicen todos los nombres. Las puertas se abren, los olvidados vuelven y Alba se reencuentra con su madre. El bucle de 1996 se cierra y la lista de clase vuelve a estar completa.",
+        "cliffhanger": "Final de temporada. El misterio del aula 3B queda cerrado: nadie se queda atrás."
+      }
+    },
+    "c3_s11_final_alba": {
+      "id": "c3_s11_final_alba",
+      "title": "La última canción de Alba",
+      "ambience": "La última puerta, Alba cantando dentro, lluvia suave al otro lado",
+      "sound": {
+        "apertura": "puerta_3b",
+        "ambiente": [
+          "tension_suspense"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "voz",
+          "text": "Dejadme cantar a mí. Sé hacerlo. Y esta vez quiero hacerlo yo.",
+          "audio": "audio/c3_s11_final_alba_00.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "dani",
+          "text": "Alba, no. Dijimos que nadie se quedaba.",
+          "audio": "audio/c3_s11_final_alba_01.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Nadie quedará atrapado. Si canto desde dentro con la puerta abierta, él no puede cerrarla. Y llevo treinta años ensayando.",
+          "audio": "audio/c3_s11_final_alba_02.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "hugo",
+          "text": "Alba...",
+          "audio": "audio/c3_s11_final_alba_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Hugo. Tú saliste gracias a mí. Déjame terminar lo que empecé.",
+          "audio": "audio/c3_s11_final_alba_04.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "narrador",
+          "text": "Alba cruza la última puerta. No la cierra. La deja abierta de par en par.",
+          "audio": "audio/c3_s11_final_alba_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Y canta las cinco notas, enteras, con una voz tranquila que ya no tiene miedo.",
+          "audio": "audio/c3_s11_final_alba_06.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Las cinco notas de Alba, enteras y tranquilas"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Las puertas de los lados se abren, y los que esperaban salen hacia la escalera.",
+          "audio": "audio/c3_s11_final_alba_07.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "puerta_3b",
+              "tipo": "sfx",
+              "nota": "Puertas que se abren"
+            }
+          ]
+        },
+        {
+          "speaker": "mara",
+          "text": "Dani. Están saliendo todos.",
+          "audio": "audio/c3_s11_final_alba_08.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "El zumbido intenta subir, pero la canción de Alba lo envuelve y lo duerme, como una nana.",
+          "audio": "audio/c3_s11_final_alba_09.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Alba Ríos. Te oigo. Y no te voy a olvidar nunca.",
+          "audio": "audio/c3_s11_final_alba_10.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Lo sé. Ya no soy la que espera. Soy la que canta.",
+          "audio": "audio/c3_s11_final_alba_11.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "narrador",
+          "text": "Salís al patio, bajo la lluvia. Desde lo alto del instituto siguen sonando cinco notas suaves, como quien cuida la puerta.",
+          "audio": "audio/c3_s11_final_alba_12.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "lluvia_instituto",
+              "tipo": "sfx",
+              "nota": "Lluvia en el patio"
+            },
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Cinco notas suaves desde lo alto del instituto"
+            }
+          ]
+        },
+        {
+          "speaker": "hugo",
+          "text": "Cada veintitrés de octubre vendré a escucharla.",
+          "audio": "audio/c3_s11_final_alba_13.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Vendremos los tres.",
+          "audio": "audio/c3_s11_final_alba_14.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "dani",
+          "text": "Los cuatro. Ella también estará.",
+          "audio": "audio/c3_s11_final_alba_15.mp3",
+          "pauseMs": 700,
+          "haptic": "final"
+        }
+      ],
+      "choices": [],
+      "next": null,
+      "ending": {
+        "id": "final_alba",
+        "title": "La que canta",
+        "summary": "Alba decide cantar desde dentro una última vez, con la puerta abierta, y saca a todos los que esperaban. El zumbido se duerme con su canción. Alba no queda atrapada: se queda como la voz que cuida la puerta, y Dani, Mara y Hugo prometen volver a escucharla cada 23 de octubre.",
+        "cliffhanger": "Final de temporada, agridulce y heroico. Alba ya no espera a nadie: ahora es la que canta."
+      }
+    },
+    "c3_s12_final_frecuencia": {
+      "id": "c3_s12_final_frecuencia",
+      "title": "La frecuencia",
+      "ambience": "Salida del cuarto piso, escaleras, lluvia que amaina, instituto vacío",
+      "sound": {
+        "apertura": "puerta_3b",
+        "ambiente": [
+          "lluvia_instituto"
+        ],
+        "campanilla_decision": false,
+        "motivo_5_notas": true
+      },
+      "lines": [
+        {
+          "speaker": "dani",
+          "text": "Salimos juntos. Ahora. Lo demás lo decidirá la puerta.",
+          "audio": "audio/c3_s12_final_frecuencia_00.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Juntos, entonces.",
+          "audio": "audio/c3_s12_final_frecuencia_01.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "narrador",
+          "text": "Alba os da la mano. Hugo abre la última puerta. Detrás hay un pasillo normal, con la lluvia al otro lado de los cristales.",
+          "audio": "audio/c3_s12_final_frecuencia_02.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "puerta_3b",
+              "tipo": "sfx",
+              "nota": "La última puerta se abre"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Cruzáis todos. Alba respira hondo, como quien sale de debajo del agua.",
+          "audio": "audio/c3_s12_final_frecuencia_03.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "¿Estamos fuera? ¿Estamos todos fuera?",
+          "audio": "audio/c3_s12_final_frecuencia_04.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "hugo",
+          "text": "Todos.",
+          "audio": "audio/c3_s12_final_frecuencia_05.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Detrás de vosotros, la última puerta se cierra sola, despacio, y deja de existir.",
+          "audio": "audio/c3_s12_final_frecuencia_06.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "puerta_3b",
+              "tipo": "sfx",
+              "nota": "La puerta se cierra despacio"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Pero antes, por la rendija, salen muchas notas, como si todos los nombres guardados salieran volando.",
+          "audio": "audio/c3_s12_final_frecuencia_07.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "voz",
+          "text": "Se han ido a casa. A donde vuelve el sonido.",
+          "audio": "audio/c3_s12_final_frecuencia_08.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "fx": "persona"
+        },
+        {
+          "speaker": "narrador",
+          "text": "Bajáis la escalera norte. La cadena rota ya no está.",
+          "audio": "audio/c3_s12_final_frecuencia_09.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "En el patio, la lluvia amaina. Alba mira el cielo como si fuera la primera vez.",
+          "audio": "audio/c3_s12_final_frecuencia_10.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "lluvia_instituto",
+              "tipo": "sfx",
+              "nota": "Lluvia que amaina"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Pasan unos días. La lista vuelve a tener tu nombre. Hugo se sienta al fondo. Y Alba viene algunos días. No todos.",
+          "audio": "audio/c3_s12_final_frecuencia_11.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "mara",
+          "text": "Nadie sabe muy bien de qué clase es. Pero todos la saludan.",
+          "audio": "audio/c3_s12_final_frecuencia_12.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "Un viernes por la tarde, sola en el pasillo de Ciencias, te pones los auriculares sin música.",
+          "audio": "audio/c3_s12_final_frecuencia_13.mp3",
+          "pauseMs": 350,
+          "haptic": null
+        },
+        {
+          "speaker": "narrador",
+          "text": "En el techo, un chasquido muy suave. La megafonía vieja.",
+          "audio": "audio/c3_s12_final_frecuencia_14.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "intercom_estatica",
+              "tipo": "sfx",
+              "nota": "Relé suave de la megafonía"
+            }
+          ]
+        },
+        {
+          "speaker": "narrador",
+          "text": "Cinco notas enteras. Y después, nada más. Como un saludo.",
+          "audio": "audio/c3_s12_final_frecuencia_15.mp3",
+          "pauseMs": 350,
+          "haptic": null,
+          "sfx": [
+            {
+              "cue": "motivo_5_notas",
+              "tipo": "musica",
+              "nota": "Cinco notas enteras, como un saludo"
+            }
+          ]
+        },
+        {
+          "speaker": "dani",
+          "text": "Te oigo.",
+          "audio": "audio/c3_s12_final_frecuencia_16.mp3",
+          "pauseMs": 700,
+          "haptic": "final"
+        }
+      ],
+      "choices": [],
+      "next": null,
+      "ending": {
+        "id": "final_frecuencia",
+        "title": "La frecuencia",
+        "summary": "Dani decide salir con todos mientras la última puerta sigue abierta, y Alba cruza con ellos. La puerta desaparece y los nombres guardados vuelven a casa. Días después, en el pasillo de Ciencias, Dani oye cinco notas enteras por la megafonía, como un saludo, y contesta: te oigo.",
+        "cliffhanger": "Final de temporada. La historia del 3B se cierra, pero la frecuencia sigue ahí, tranquila, por si alguien quiere escuchar."
+      }
+    }
+  },
+  "production": {
+    "version": "neuronal_es_es",
+    "estado": "Capítulo 3 producido con voces neuronales gratuitas es-ES, efectos y las cinco notas",
+    "idioma": "Castellano de España en todas las voces",
+    "continuidad": "La primera decisión elige el final del Capítulo 2 desde el que se continúa: la quinta nota (final_nota), el nombre que falta (final_nombre) o la que se queda (final_trato). Las tres ramas se unen en c3_s03_plan.",
+    "regla_onomatopeyas": "Ninguna onomatopeya se lee en voz alta; cada sonido va como cue en sfx",
+    "reparto": {
+      "narrador": {
+        "voz": "es-ES-XimenaNeural",
+        "ajuste": "rate +8%"
+      },
+      "dani": {
+        "voz": "es-ES-ElviraNeural",
+        "ajuste": "rate +8%, pitch +4Hz"
+      },
+      "mara": {
+        "voz": "es-ES-ElviraNeural",
+        "ajuste": "rate +12%, pitch +16Hz",
+        "tratamiento": "filtro_movil cuando habla por el móvil"
+      },
+      "hugo": {
+        "voz": "es-ES-AlvaroNeural",
+        "ajuste": "rate +8%"
+      },
+      "voz": {
+        "alias": "la_voz",
+        "voz": "es-ES-XimenaNeural",
+        "ajuste": "rate +2%, pitch -8Hz",
+        "tratamiento": "megafonía o casete cuando toca; voz casi limpia cuando Alba habla en persona (fx=persona)"
+      }
+    }
+  }
+}
