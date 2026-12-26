@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0a14">
+  <meta name="description" content="La frecuencia del 3B, capítulo 2: La quinta nota. Serie interactiva en audio.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230b0a14%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 text-anchor=%27middle%27 fill=%27%23ff7ab8%27%3E%E2%99%AA%3C/text%3E%3C/svg%3E">
+  <title>La frecuencia del 3B — Capítulo 2: La quinta nota</title>
+  <style>
+:root {
+  --fondo: #0b0a14;
+  --fondo-2: #151327;
+  --fondo-3: #1f1b38;
+  --texto: #f4f1ff;
+  --texto-suave: #c9c3e6;
+  --acento: #ff7ab8;
+  --acento-2: #7ad7ff;
+  --borde: #8f86c9;
+  --foco: #ffe066;
+  --peligro: #ffb3b3;
+  --radio: 16px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+body {
+  min-height: 100vh;
+  background-image: radial-gradient(ellipse at top, #241d45 0%, var(--fondo) 60%);
+}
+
+.cabecera, main, .pie {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 12px 16px;
+}
+
+h1 {
+  margin: 8px 0 0;
+  font-size: 2.2rem;
+  letter-spacing: 0.04em;
+  color: var(--acento);
+}
+
+h2 { font-size: 1.5rem; margin: 12px 0; }
+h3 { font-size: 1.2rem; margin: 8px 0; }
+
+.dedicatoria, .pie {
+  color: var(--texto-suave);
+  font-size: 0.95rem;
+}
+
+.sinopsis { color: var(--texto); }
+.consejo, .estado { color: var(--texto-suave); font-size: 0.95rem; }
+
+section { margin-bottom: 20px; }
+
+.dialogo {
+  background: var(--fondo-2);
+  border: 2px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 16px;
+  min-height: 160px;
+}
+
+.hablante {
+  margin: 0 0 6px;
+  font-weight: 700;
+  color: var(--acento-2);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.9rem;
+}
+
+.linea { margin: 0; font-size: 1.25rem; }
+
+.decision, .final {
+  background: var(--fondo-3);
+  border: 2px solid var(--acento);
+  border-radius: var(--radio);
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.gancho { font-style: italic; color: var(--acento-2); }
+
+.pila { display: flex; flex-direction: column; gap: 14px; }
+
+.rejilla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.boton {
+  display: block;
+  width: 100%;
+  min-height: 72px;
+  padding: 16px 18px;
+  font: inherit;
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--texto);
+  background: var(--fondo-3);
+  border: 3px solid var(--borde);
+  border-radius: var(--radio);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.boton.principal {
+  background: var(--acento);
+  border-color: #ffd1e6;
+  color: #1a0612;
+  min-height: 84px;
+  font-size: 1.3rem;
+}
+
+.boton.opcion {
+  background: #2a2350;
+  border-color: var(--acento-2);
+  text-align: left;
+  min-height: 84px;
+}
+
+.boton.voz { border-color: var(--foco); }
+
+.boton.secundario {
+  background: transparent;
+  border-style: dashed;
+  min-height: 60px;
+  font-size: 1rem;
+}
+
+.boton:focus-visible, [tabindex="-1"]:focus-visible, .skip:focus {
+  outline: 5px solid var(--foco);
+  outline-offset: 3px;
+}
+
+.boton:active { transform: scale(0.985); }
+
+.ajustes { border-top: 2px solid var(--fondo-3); padding-top: 12px; }
+
+.sr-only, .oculto-visual {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--foco);
+  color: #000;
+  padding: 12px;
+  z-index: 10;
+}
+.skip:focus { left: 8px; }
+
+#capa-negra {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  color: #000;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+#capa-negra[hidden] { display: none; }
+
+@media (max-width: 420px) {
+  .rejilla { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .boton:active { transform: none; }
+}
+
+@media (prefers-contrast: more) {
+  :root { --borde: #ffffff; --texto-suave: #ffffff; }
+}
+
+</style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <h1>La frecuencia del 3B</h1>
+    <p class="dedicatoria">Audiora · Serie interactiva en audio</p>
+  </header>
+
+  <main id="contenido">
+    <!-- Pantalla de inicio -->
+    <section id="pantalla-inicio" aria-labelledby="titulo-inicio">
+      <h2 id="titulo-inicio">Capítulo 2: La quinta nota</h2>
+      <p id="sinopsis-inicio" class="sinopsis">Cargando la historia…</p>
+      <p class="consejo"><a href="../" style="color: var(--acento-2)">Volver al capítulo 1</a></p>
+      <p class="consejo">Ponte los auriculares. Pulsa Empezar y deja que la historia te lleve.</p>
+      <div class="pila">
+        <button id="btn-empezar" class="boton principal" type="button">Empezar capítulo 2</button>
+        <button id="btn-continuar" class="boton" type="button" hidden>Continuar donde lo dejé</button>
+        <button id="btn-desde-cero" class="boton secundario" type="button" hidden>Empezar desde el principio</button>
+      </div>
+    </section>
+
+    <!-- Pantalla de reproducción -->
+    <section id="pantalla-repro" aria-labelledby="titulo-escena" hidden>
+      <h2 id="titulo-escena" tabindex="-1">Escena</h2>
+      <p id="estado-escena" class="estado"></p>
+
+      <section class="dialogo" aria-labelledby="etiqueta-dialogo">
+        <h3 id="etiqueta-dialogo" class="oculto-visual">Lo que se está diciendo</h3>
+        <p id="hablante" class="hablante"></p>
+        <p id="linea-actual" class="linea"></p>
+      </section>
+
+      <section id="zona-decision" class="decision" aria-labelledby="titulo-decision" hidden>
+        <h3 id="titulo-decision" tabindex="-1">¿Qué haces?</h3>
+        <div id="lista-opciones" class="pila"></div>
+        <button id="btn-voz" class="boton voz" type="button" hidden>Elegir por voz</button>
+        <p id="estado-voz" class="estado"></p>
+      </section>
+
+      <section id="zona-final" class="final" aria-labelledby="titulo-final" hidden>
+        <h3 id="titulo-final" tabindex="-1">Final del episodio</h3>
+        <p id="resumen-final"></p>
+        <p id="gancho-final" class="gancho"></p>
+        <div class="pila">
+          <button id="btn-repetir-episodio" class="boton principal" type="button">Volver a jugar y probar otras decisiones</button>
+        </div>
+      </section>
+
+      <section class="controles" aria-labelledby="titulo-controles">
+        <h3 id="titulo-controles">Controles</h3>
+        <div class="rejilla">
+          <button id="btn-pausa" class="boton" type="button" aria-pressed="false">Pausar</button>
+          <button id="btn-repetir" class="boton" type="button">Repetir última línea</button>
+          <button id="btn-velocidad" class="boton" type="button">Velocidad: 1.0x</button>
+          <button id="btn-reiniciar" class="boton secundario" type="button">Reiniciar capítulo</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- Ajustes -->
+    <section class="ajustes" aria-labelledby="titulo-ajustes">
+      <h2 id="titulo-ajustes">Ajustes</h2>
+      <div class="pila">
+        <button id="btn-modo-voz" class="boton secundario" type="button" aria-pressed="false">Voces: voces reales de la app</button>
+        <button id="btn-efectos" class="boton secundario" type="button" aria-pressed="true">Efectos de sonido: activados</button>
+        <button id="btn-vibracion" class="boton secundario" type="button" aria-pressed="true">Vibración: activada</button>
+        <button id="btn-pantalla-negra" class="boton secundario" type="button" aria-pressed="false">Modo solo audio / pantalla negra: desactivado</button>
+      </div>
+    </section>
+
+    <!-- Anuncios para lectores de pantalla -->
+    <div id="anuncios" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+  </main>
+
+  <footer class="pie">
+    <p>Audiora · Estudios HYS</p>
+  </footer>
+
+  <!-- Único reproductor reutilizado para todas las líneas (iPhone Safari permite así el avance automático) -->
+  <audio id="reproductor-audio" playsinline webkit-playsinline preload="auto" aria-hidden="true"></audio>
+
+  <div id="capa-negra" hidden aria-hidden="true">
+    <p>Modo solo audio. Toca dos veces en cualquier parte o pulsa Escape para volver a ver la pantalla.</p>
+  </div>
+
+  <!-- Copia del episodio como script para que funcione abriendo index.html con doble clic (file://) -->
+  <script>
+/* Motor de series interactivas en audio (HTML5, sin paso de compilación).
+ * Lee un episodio JSON según docs/SCHEMA_HISTORIA.md y lo reproduce con audio o voz sintética. */
+(function () {
+  "use strict";
+
+  var EPISODIO_URL = "historia.json";
+  var CLAVE_PARTIDA = "frecuencia3b.cap02.partida.v1";
+  var CLAVE_AJUSTES = "frecuencia3b.ajustes.v1";
+  var VELOCIDADES = [0.85, 1.0, 1.15, 1.3];
+  var NUMEROS = [
+    ["1", "uno", "una", "primera", "primero", "opcion uno", "la primera"],
+    ["2", "dos", "segunda", "segundo", "opcion dos", "la segunda"],
+    ["3", "tres", "tercera", "tercero", "opcion tres", "la tercera"]
+  ];
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  var el = {
+    inicio: $("pantalla-inicio"), repro: $("pantalla-repro"),
+    sinopsis: $("sinopsis-inicio"), tituloInicio: $("titulo-inicio"),
+    empezar: $("btn-empezar"), continuar: $("btn-continuar"), desdeCero: $("btn-desde-cero"),
+    tituloEscena: $("titulo-escena"), estadoEscena: $("estado-escena"),
+    hablante: $("hablante"), linea: $("linea-actual"),
+    decision: $("zona-decision"), tituloDecision: $("titulo-decision"), opciones: $("lista-opciones"),
+    voz: $("btn-voz"), estadoVoz: $("estado-voz"),
+    final: $("zona-final"), tituloFinal: $("titulo-final"), resumenFinal: $("resumen-final"), ganchoFinal: $("gancho-final"),
+    repetirEpisodio: $("btn-repetir-episodio"),
+    pausa: $("btn-pausa"), repetir: $("btn-repetir"), velocidad: $("btn-velocidad"), reiniciar: $("btn-reiniciar"),
+    efectos: $("btn-efectos"), vibracion: $("btn-vibracion"), pantallaNegra: $("btn-pantalla-negra"),
+    modoVoz: $("btn-modo-voz"), audio: $("reproductor-audio"),
+    capaNegra: $("capa-negra"), anuncios: $("anuncios")
+  };
+
+  var episodio = null;
+  var estado = nuevaPartida();
+  // lectorPantalla = false -> "Voces reales de la app" (audios grabados, por defecto).
+  // lectorPantalla = true  -> "Modo lector de pantalla (sin voces grabadas)": cada línea se anuncia para VoiceOver/TalkBack/braille.
+  var ajustes = { efectos: true, vibracion: true, velocidad: 1.0, pantallaNegra: false, lectorPantalla: false };
+
+  // fase: "inicio" | "linea" | "decision" | "final"
+  var fase = "inicio";
+  var pausado = false;
+  var token = 0;            // invalida reproducciones antiguas
+  var temporizador = null;
+  var audioActual = null;   // el <audio> único mientras suena una línea grabada
+  var audioDesbloqueado = false;
+  var vigilante = null;     // red de seguridad por si no llega el evento "ended"
+  var esperaPausa = null;    // función a ejecutar al reanudar si se pausó durante una pausa
+  var vozElegida = null;
+
+  function nuevaPartida() {
+    return { episodeId: null, sceneId: null, lineIndex: 0, flags: {}, history: [], finished: false, endingId: null };
+  }
+
+  /* ---------- utilidades ---------- */
+
+  function anunciar(texto) {
+    el.anuncios.textContent = "";
+    setTimeout(function () { el.anuncios.textContent = texto; }, 60);
+  }
+
+  function normalizar(t) {
+    return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9ñ ]/g, " ").replace(/\s+/g, " ").trim();
+  }
+
+  function leerJSON(clave) {
+    try { var v = localStorage.getItem(clave); return v ? JSON.parse(v) : null; } catch (e) { return null; }
+  }
+  function guardarJSON(clave, valor) {
+    try { localStorage.setItem(clave, JSON.stringify(valor)); } catch (e) { /* almacenamiento no disponible */ }
+  }
+  function borrarGuardado() {
+    try { localStorage.removeItem(CLAVE_PARTIDA); } catch (e) { /* nada */ }
+  }
+
+  function guardarPartida() {
+    if (!episodio || fase === "inicio") return;
+    estado.episodeId = episodio.id;
+    guardarJSON(CLAVE_PARTIDA, estado);
+  }
+
+  function guardarAjustes() { guardarJSON(CLAVE_AJUSTES, ajustes); }
+
+  function escenaActual() { return episodio.scenes[estado.sceneId]; }
+
+  function nombrePersonaje(id) {
+    var c = episodio.characters[id];
+    return c && c.name ? c.name : id;
+  }
+
+  /* ---------- efectos de sonido (Web Audio) ---------- */
+
+  var ctxAudio = null;
+  function contexto() {
+    if (!ctxAudio) {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) { try { ctxAudio = new AC(); } catch (e) { ctxAudio = null; } }
+    }
+    if (ctxAudio && ctxAudio.state === "suspended") { try { ctxAudio.resume(); } catch (e) { /* nada */ } }
+    return ctxAudio;
+  }
+
+  function tono(freq, inicio, dur, vol) {
+    var ctx = contexto();
+    if (!ctx) return;
+    var t0 = ctx.currentTime + inicio;
+    var osc = ctx.createOscillator();
+    var g = ctx.createGain();
+    osc.type = "sine";
+    osc.frequency.value = freq;
+    g.gain.setValueAtTime(0.0001, t0);
+    g.gain.exponentialRampToValueAtTime(vol, t0 + 0.03);
+    g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+    osc.connect(g); g.connect(ctx.destination);
+    osc.start(t0); osc.stop(t0 + dur + 0.05);
+  }
+
+  function efecto(tipo) {
+    if (!ajustes.efectos) return;
+    try {
+      if (tipo === "escena") { tono(392, 0, 0.35, 0.06); tono(587, 0.12, 0.4, 0.05); }
+      else if (tipo === "decision") { tono(523, 0, 0.25, 0.07); tono(659, 0.18, 0.25, 0.07); tono(784, 0.36, 0.35, 0.07); }
+      else if (tipo === "eleccion") { tono(880, 0, 0.18, 0.06); }
+      else if (tipo === "final") { tono(440, 0, 0.6, 0.06); tono(554, 0.25, 0.6, 0.05); tono(659, 0.5, 0.9, 0.05); }
+    } catch (e) { /* sin audio */ }
+  }
+
+  /* ---------- vibración ---------- */
+
+  function vibrar(patron) {
+    if (!ajustes.vibracion || !patron) return;
+    var p = null;
+    if (patron === "light") p = 30;
+    else if (patron === "medium") p = 80;
+    else if (patron === "pulse") p = [60, 60, 60, 60, 60];
+    else if (patron === "escena") p = [40, 80, 40];
+    else if (patron === "decision") p = [120, 80, 120];
+    else if (patron === "final") p = [200, 100, 200, 100, 400];
+    if (p === null) return;
+    try {
+      var H = window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Haptics;
+      if (H && typeof H.vibrate === "function") {
+        var ms = Array.isArray(p) ? p.reduce(function (a, b) { return a + b; }, 0) : p;
+        H.vibrate({ duration: ms }).catch(function () {});
+        return;
+      }
+    } catch (e) { /* seguir con navigator */ }
+    try { if (navigator.vibrate) navigator.vibrate(p); } catch (e) { /* sin vibración */ }
+  }
+
+  /* ---------- voz sintética ---------- */
+
+  var synth = window.speechSynthesis || null;
+
+  function buscarVozES() {
+    if (!synth) return null;
+    var voces = [];
+    try { voces = synth.getVoices() || []; } catch (e) { return null; }
+    var es = voces.filter(function (v) { return /^es([-_]|$)/i.test(v.lang); });
+    var esp = es.filter(function (v) { return /es[-_]ES/i.test(v.lang); });
+    return esp[0] || es[0] || null;
+  }
+  if (synth) {
+    vozElegida = buscarVozES();
+    try { synth.addEventListener("voiceschanged", function () { vozElegida = buscarVozES(); }); }
+    catch (e) { synth.onvoiceschanged = function () { vozElegida = buscarVozES(); }; }
+  }
+
+  function detenerVoz() {
+    token++;
+    if (temporizador) { clearTimeout(temporizador); temporizador = null; }
+    esperaPausa = null;
+    if (synth) { try { synth.cancel(); } catch (e) { /* nada */ } }
+    if (vigilante) { clearTimeout(vigilante); vigilante = null; }
+    var a = el.audio;
+    if (a) {
+      a.onended = null; a.onerror = null;
+      try { a.pause(); } catch (e) { /* nada */ }
+    }
+    audioActual = null;
+  }
+
+  /* ---------- audio real (un único <audio> reutilizado) ---------- */
+
+  // Silencio WAV mínimo para desbloquear el elemento <audio> dentro del gesto del usuario (iPhone Safari).
+  var SILENCIO = "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAAAAAA==";
+
+  function desbloquearAudio() {
+    var a = el.audio;
+    if (!a || audioDesbloqueado) return;
+    try {
+      a.setAttribute("playsinline", "");
+      if (!a.getAttribute("src")) a.src = SILENCIO;
+      var p = a.play();
+      audioDesbloqueado = true;
+      if (p && p.catch) p.catch(function () { /* se desbloqueará al reproducir la primera línea */ });
+    } catch (e) { /* nada */ }
+  }
+
+  // Los audios embebidos (data:) se convierten a Blob URL, más fiable en iPhone Safari.
+  var cacheBlobs = {};
+  function fuenteAudio(ruta) {
+    var mapa = window.__FRECUENCIA3B_AUDIO__;
+    var dato = mapa && mapa[ruta];
+    if (!dato) return ruta;
+    if (cacheBlobs[ruta]) return cacheBlobs[ruta];
+    try {
+      if (typeof atob === "function" && typeof Blob !== "undefined" && window.URL && URL.createObjectURL && dato.indexOf(";base64,") !== -1) {
+        var bin = atob(dato.slice(dato.indexOf(";base64,") + 8));
+        var bytes = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        cacheBlobs[ruta] = URL.createObjectURL(new Blob([bytes], { type: "audio/mpeg" }));
+        return cacheBlobs[ruta];
+      }
+    } catch (e) { /* usar el data: directamente */ }
+    return dato;
+  }
+
+  function usaAudioReal(l) {
+    return !ajustes.lectorPantalla && !!(l && l.audio);
+  }
+
+  function modoLector() { return !!ajustes.lectorPantalla; }
+
+  // Lee un texto. Llama a alTerminar cuando acaba (o si falla, tras un tiempo estimado).
+  function decir(texto, personaje, alTerminar) {
+    var mio = token;
+    var hecho = false;
+    var terminar = function () {
+      if (hecho || mio !== token) return;
+      hecho = true;
+      if (temporizador) { clearTimeout(temporizador); temporizador = null; }
+      alTerminar();
+    };
+    if (!synth || typeof SpeechSynthesisUtterance === "undefined") {
+      // Sin voz sintética: se muestra el texto y se deja tiempo para leerlo.
+      var ms = Math.max(1800, String(texto).length * 55) / ajustes.velocidad;
+      temporizador = setTimeout(terminar, ms);
+      return;
+    }
+    var u = new SpeechSynthesisUtterance(texto);
+    u.lang = "es-ES";
+    if (!vozElegida) vozElegida = buscarVozES();
+    try { if (vozElegida) u.voice = vozElegida; } catch (e) { vozElegida = null; }
+    var c = (personaje && episodio && episodio.characters[personaje]) || {};
+    var pitch = typeof c.voicePitch === "number" ? c.voicePitch : 1;
+    var rate = typeof c.voiceRate === "number" ? c.voiceRate : 1;
+    u.pitch = Math.min(2, Math.max(0, pitch));
+    u.rate = Math.min(3, Math.max(0.3, rate * ajustes.velocidad));
+    u.onend = terminar;
+    u.onerror = function () { terminar(); };
+    // Red de seguridad por si el navegador no lanza onend.
+    var estimado = (Math.max(1500, String(texto).length * 75) / u.rate) + 4000;
+    temporizador = setTimeout(terminar, estimado);
+    try { synth.speak(u); } catch (e) { terminar(); }
+  }
+
+  function reproducirArchivo(ruta, alTerminar, siFalla) {
+    var mio = token;
+    var a = el.audio;
+    if (!a) { siFalla(); return; }
+    audioActual = a;
+    var fallo = false;
+    var limpiar = function () {
+      if (vigilante) { clearTimeout(vigilante); vigilante = null; }
+      a.onended = null; a.onerror = null;
+    };
+    var fallar = function () {
+      if (fallo || mio !== token) return;
+      fallo = true; limpiar(); audioActual = null; siFalla();
+    };
+    a.onended = function () {
+      if (mio !== token) return;
+      limpiar(); audioActual = null; alTerminar();
+    };
+    a.onerror = fallar;
+    try { a.pause(); } catch (e) { /* nada */ }
+    a.src = fuenteAudio(ruta);
+    try { a.load(); } catch (e) { /* nada */ }
+    try { a.currentTime = 0; } catch (e) { /* nada */ }
+    a.playbackRate = ajustes.velocidad;
+    var p = a.play();
+    if (p && p.catch) p.catch(function (err) {
+      // AbortError: se cambió de línea antes de empezar; no es un fallo real.
+      if (err && err.name === "AbortError") return;
+      fallar();
+    });
+    // Red de seguridad: si "ended" no llega, avanzar cuando el audio haya terminado.
+    var vigilar = function () {
+      vigilante = null;
+      if (mio !== token || fallo) return;
+      if (pausado) { vigilante = setTimeout(vigilar, 1000); return; }
+      if (a.ended) { limpiar(); audioActual = null; alTerminar(); return; }
+      vigilante = setTimeout(vigilar, 1000);
+    };
+    var programar = function () {
+      if (mio !== token) return;
+      var d = isFinite(a.duration) && a.duration > 0 ? a.duration : 20;
+      vigilante = setTimeout(vigilar, (d / ajustes.velocidad) * 1000 + 2500);
+    };
+    if (a.readyState >= 1) programar();
+    else {
+      a.addEventListener("loadedmetadata", programar, { once: true });
+      vigilante = setTimeout(function () { if (vigilante === null) programar(); }, 4000);
+    }
+  }
+
+  // Modo lector de pantalla: anuncia la línea y avanza tras un tiempo de lectura estimado.
+  function leerConLector(texto, alTerminar) {
+    var mio = token;
+    anunciar(texto);
+    var ms = (Math.max(2200, String(texto).length * 70) / ajustes.velocidad) + 600;
+    var restante = ms;
+    var marca = Date.now();
+    var paso = function () {
+      temporizador = null;
+      if (mio !== token) return;
+      if (pausado) { temporizador = setTimeout(paso, 300); marca = Date.now(); return; }
+      restante -= Date.now() - marca;
+      marca = Date.now();
+      if (restante <= 0) { alTerminar(); return; }
+      temporizador = setTimeout(paso, Math.min(restante, 300));
+    };
+    temporizador = setTimeout(paso, Math.min(restante, 300));
+  }
+
+  /* ---------- flujo del episodio ---------- */
+
+  function mostrarRepro() {
+    el.inicio.hidden = true;
+    el.repro.hidden = false;
+  }
+
+  function entrarEscena(id, anunciarTitulo) {
+    estado.sceneId = id;
+    estado.lineIndex = 0;
+    var s = escenaActual();
+    el.tituloEscena.textContent = s.title || "Escena";
+    el.estadoEscena.textContent = s.ambience ? "Ambiente: " + s.ambience : "";
+    el.decision.hidden = true;
+    el.final.hidden = true;
+    if (anunciarTitulo) {
+      efecto("escena");
+      vibrar("escena");
+      // Con voces reales no se anuncia la escena: VoiceOver pisaría la primera línea.
+      if (modoLector()) anunciar("Escena: " + (s.title || ""));
+    }
+    guardarPartida();
+    reproducirLinea();
+  }
+
+  var precargador = null;
+  function precargar(ruta) {
+    if (!ruta) return;
+    try {
+      if (!precargador) { precargador = new Audio(); precargador.preload = "auto"; }
+      precargador.src = ruta;
+      precargador.load();
+    } catch (e) { /* nada */ }
+  }
+
+  function reproducirLinea() {
+    detenerVoz();
+    fase = "linea";
+    pausado = false;
+    actualizarBotonPausa();
+    var s = escenaActual();
+    var lineas = s.lines || [];
+    if (estado.lineIndex >= lineas.length) { finDeLineas(); return; }
+    var l = lineas[estado.lineIndex];
+    guardarPartida();
+    if (lineas[estado.lineIndex + 1] && lineas[estado.lineIndex + 1].audio) precargar(lineas[estado.lineIndex + 1].audio);
+
+    el.hablante.textContent = nombrePersonaje(l.speaker);
+    el.linea.textContent = l.text;
+    vibrar(l.haptic);
+
+    var mio = token;
+    var despues = function () {
+      if (mio !== token) return;
+      var pausa = typeof l.pauseMs === "number" ? Math.max(250, Math.min(400, l.pauseMs)) : 300;
+      var avanzar = function () {
+        if (mio !== token) return;
+        esperaPausa = null;
+        estado.lineIndex++;
+        reproducirLinea();
+      };
+      var lanzarPausa = function () {
+        if (mio !== token) return;
+        if (pausado) { esperaPausa = avanzar; return; }
+        temporizador = setTimeout(avanzar, pausa / ajustes.velocidad);
+      };
+      lanzarPausa();
+    };
+
+    if (usaAudioReal(l)) {
+      // Audio real: el texto se muestra en pantalla pero NO se anuncia (VoiceOver no pisa al personaje).
+      reproducirArchivo(l.audio, despues, function () {
+        if (modoLector()) leerConLector(nombrePersonaje(l.speaker) + ". " + l.text, despues);
+        else decir(l.text, l.speaker, despues);
+      });
+    } else if (modoLector()) {
+      leerConLector(nombrePersonaje(l.speaker) + ". " + l.text, despues);
+    } else if (l.audio) {
+      reproducirArchivo(l.audio, despues, function () { decir(l.text, l.speaker, despues); });
+    } else {
+      decir(l.text, l.speaker, despues);
+    }
+  }
+
+  function finDeLineas() {
+    var s = escenaActual();
+    if (Array.isArray(s.choices) && s.choices.length > 0) { mostrarDecision(); return; }
+    if (s.ending) { mostrarFinal(s.ending); return; }
+    if (s.next && episodio.scenes[s.next]) { entrarEscena(s.next, true); return; }
+    // Episodio mal formado: avisar sin bloquear.
+    anunciar("La historia se ha detenido: esta escena no tiene continuación.");
+    el.estadoEscena.textContent = "Esta escena no tiene continuación.";
+  }
+
+  function hayVocesReales() {
+    if (modoLector() || !episodio) return false;
+    var s = episodio.scenes[episodio.startScene];
+    return !!(s && s.lines && s.lines.some(function (l) { return !!l.audio; }));
+  }
+
+  function mostrarDecision() {
+    fase = "decision";
+    var s = escenaActual();
+    estado.lineIndex = (s.lines || []).length;
+    guardarPartida();
+    el.opciones.innerHTML = "";
+    s.choices.forEach(function (op, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "boton opcion";
+      b.id = "opcion-" + i;
+      b.textContent = "Opción " + (i + 1) + ": " + op.label;
+      b.setAttribute("data-indice", String(i));
+      b.addEventListener("click", function () { elegir(i); });
+      el.opciones.appendChild(b);
+    });
+    el.decision.hidden = false;
+    el.estadoVoz.textContent = "";
+    efecto("decision");
+    vibrar("decision");
+
+    var lista = s.choices.map(function (op, i) {
+      return "Opción " + (i + 1) + ": " + op.label + ".";
+    }).join(" ");
+    // Aviso suave; las opciones las recorre la persona con VoiceOver deslizando.
+    var aviso = "Tu turno. Elige una opción. " + lista;
+    if (reconocimientoDisponible()) aviso += " También puedes pulsar Elegir por voz.";
+    anunciar(aviso);
+
+    if (!hayVocesReales() && !modoLector()) {
+      var mio = token;
+      decir("Tienes que decidir. " + lista, "narrador", function () { if (mio !== token) return; });
+    }
+    setTimeout(function () {
+      var primero = $("opcion-0");
+      if (primero && fase === "decision") primero.focus();
+    }, 120);
+  }
+
+  function elegir(i) {
+    if (fase !== "decision") return;
+    var s = escenaActual();
+    var op = s.choices[i];
+    if (!op) return;
+    detenerVoz();
+    pararReconocimiento();
+    if (op.setFlag) estado.flags[op.setFlag] = true;
+    estado.history.push({ sceneId: s.id, choiceId: op.id, label: op.label, flag: op.setFlag || null });
+    efecto("eleccion");
+    vibrar("light");
+    if (modoLector()) anunciar("Has elegido: " + op.label);
+    if (op.next && episodio.scenes[op.next]) {
+      entrarEscena(op.next, true);
+    } else {
+      anunciar("Esa opción no lleva a ninguna escena.");
+    }
+  }
+
+  function mostrarFinal(fin) {
+    fase = "final";
+    estado.finished = true;
+    estado.endingId = fin.id || null;
+    estado.lineIndex = (escenaActual().lines || []).length;
+    guardarPartida();
+    el.decision.hidden = true;
+    el.final.hidden = false;
+    el.tituloFinal.textContent = "Final: " + (fin.title || "del episodio");
+    el.resumenFinal.textContent = fin.summary || "";
+    el.ganchoFinal.textContent = fin.cliffhanger || "";
+    efecto("final");
+    vibrar("final");
+    var texto = "Final del episodio. " + (fin.title || "") + ". " + (fin.summary || "") + " " + (fin.cliffhanger || "");
+    anunciar(texto + " Puedes volver a jugar y probar otras decisiones.");
+    if (!hayVocesReales() && !modoLector()) {
+      var mio = token;
+      decir(texto, "narrador", function () { if (mio !== token) return; });
+    }
+    setTimeout(function () { if (fase === "final") el.tituloFinal.focus(); }, 80);
+  }
+
+  /* ---------- controles ---------- */
+
+  function actualizarBotonPausa() {
+    el.pausa.textContent = pausado ? "Reproducir" : "Pausar";
+    el.pausa.setAttribute("aria-pressed", pausado ? "true" : "false");
+  }
+
+  function alternarPausa() {
+    if (fase === "inicio") return;
+    if (fase !== "linea") {
+      // En decisión o final: repetir lo último dicho.
+      repetirUltima();
+      return;
+    }
+    if (!pausado) {
+      pausado = true;
+      if (temporizador) { clearTimeout(temporizador); temporizador = null; }
+      if (synth) { try { synth.pause(); } catch (e) { /* nada */ } }
+      if (audioActual) { try { audioActual.pause(); } catch (e) { /* nada */ } }
+      // Si el navegador no soporta bien pause de voz, se repetirá la línea al reanudar.
+      actualizarBotonPausa();
+      anunciar("En pausa");
+    } else {
+      pausado = false;
+      actualizarBotonPausa();
+      anunciar("Continuamos");
+      if (esperaPausa) { var f = esperaPausa; esperaPausa = null; f(); return; }
+      if (audioActual) {
+        audioActual.playbackRate = ajustes.velocidad;
+        var p = audioActual.play();
+        if (p && p.catch) p.catch(function () { if (!pausado && fase === "linea") reproducirLinea(); });
+        return;
+      }
+      if (modoLector()) {
+        // El temporizador de lectura sigue contando solo; si no hay ninguno, repetir la línea.
+        if (!temporizador && !esperaPausa) reproducirLinea();
+        return;
+      }
+      var hablando = synth && (synth.speaking || synth.paused);
+      if (hablando) { try { synth.resume(); } catch (e) { /* nada */ } }
+      else { reproducirLinea(); }
+      // Algunos navegadores (Android) cancelan la voz al pausar: si no sigue, repetir la línea.
+      setTimeout(function () {
+        if (!pausado && fase === "linea" && !audioActual && synth && !synth.speaking && !temporizador) reproducirLinea();
+      }, 400);
+    }
+  }
+
+  function repetirUltima() {
+    if (fase === "inicio" || !episodio) return;
+    if (fase === "decision") { mostrarDecision(); return; }
+    if (fase === "final") { var s = escenaActual(); if (s.ending) mostrarFinal(s.ending); return; }
+    var s2 = escenaActual();
+    if (estado.lineIndex >= (s2.lines || []).length) estado.lineIndex = Math.max(0, (s2.lines || []).length - 1);
+    pausado = false;
+    reproducirLinea();
+    if (modoLector()) anunciar("Repitiendo la última línea");
+  }
+
+  function cambiarVelocidad() {
+    var i = VELOCIDADES.indexOf(ajustes.velocidad);
+    ajustes.velocidad = VELOCIDADES[(i + 1) % VELOCIDADES.length];
+    guardarAjustes();
+    actualizarBotonVelocidad();
+    anunciar("Velocidad " + ajustes.velocidad.toFixed(2).replace(".", ",") + " equis");
+    if (audioActual) {
+      // Audio real: se cambia la velocidad sin reiniciar la línea.
+      try { audioActual.playbackRate = ajustes.velocidad; } catch (e) { /* nada */ }
+      return;
+    }
+    if (fase === "linea" && !pausado && !modoLector()) reproducirLinea();
+  }
+
+  function actualizarBotonVelocidad() {
+    el.velocidad.textContent = "Velocidad: " + ajustes.velocidad.toFixed(2).replace(/0$/, "") + "x";
+  }
+
+  function empezarDeNuevo(confirmar) {
+    if (confirmar && !window.confirm("¿Reiniciar el capítulo desde el principio? Se borrará la partida guardada.")) return;
+    detenerVoz();
+    pararReconocimiento();
+    borrarGuardado();
+    estado = nuevaPartida();
+    mostrarRepro();
+    entrarEscena(episodio.startScene, true);
+  }
+
+  function continuarPartida() {
+    var g = leerJSON(CLAVE_PARTIDA);
+    if (!g || !episodio.scenes[g.sceneId]) { empezarDeNuevo(false); return; }
+    estado = {
+      episodeId: g.episodeId, sceneId: g.sceneId, lineIndex: g.lineIndex || 0,
+      flags: g.flags || {}, history: g.history || [], finished: !!g.finished, endingId: g.endingId || null
+    };
+    mostrarRepro();
+    var s = escenaActual();
+    el.tituloEscena.textContent = s.title || "Escena";
+    el.estadoEscena.textContent = s.ambience ? "Ambiente: " + s.ambience : "";
+    var n = (s.lines || []).length;
+    if (estado.lineIndex >= n) {
+      // Se guardó justo al terminar las líneas: ir a la decisión, final o siguiente escena.
+      detenerVoz();
+      finDeLineas();
+    } else {
+      anunciar("Continuamos en la escena: " + (s.title || ""));
+      reproducirLinea();
+    }
+  }
+
+  /* ---------- elegir por voz ---------- */
+
+  var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+  var reconocimiento = null;
+  var escuchando = false;
+
+  function reconocimientoDisponible() { return !!SR; }
+
+  function pararReconocimiento() {
+    if (reconocimiento && escuchando) { try { reconocimiento.stop(); } catch (e) { /* nada */ } }
+    escuchando = false;
+  }
+
+  function interpretarOpcion(frases, opciones) {
+    for (var f = 0; f < frases.length; f++) {
+      var dicho = " " + normalizar(frases[f]) + " ";
+      // 1) por número / ordinal
+      for (var n = 0; n < opciones.length && n < NUMEROS.length; n++) {
+        for (var k = 0; k < NUMEROS[n].length; k++) {
+          if (dicho.indexOf(" " + NUMEROS[n][k] + " ") !== -1) return n;
+        }
+      }
+      // 2) por etiqueta o pista de voz: mayor coincidencia de palabras
+      var mejor = -1, mejorPuntos = 0;
+      for (var o = 0; o < opciones.length; o++) {
+        var objetivo = normalizar(opciones[o].label + " " + (opciones[o].voiceHint || ""));
+        var palabras = objetivo.split(" ").filter(function (w) { return w.length > 3; });
+        var puntos = 0;
+        palabras.forEach(function (w) { if (dicho.indexOf(" " + w + " ") !== -1) puntos++; });
+        if (normalizar(opciones[o].label) && dicho.indexOf(" " + normalizar(opciones[o].label) + " ") !== -1) puntos += 5;
+        if (puntos > mejorPuntos) { mejorPuntos = puntos; mejor = o; }
+      }
+      if (mejor !== -1 && mejorPuntos >= 1) return mejor;
+    }
+    return -1;
+  }
+
+  function escucharOpcion() {
+    if (fase !== "decision" || !SR) return;
+    if (escuchando) { pararReconocimiento(); return; }
+    detenerVoz();
+    try { reconocimiento = new SR(); } catch (e) { el.estadoVoz.textContent = "El reconocimiento de voz no está disponible."; return; }
+    reconocimiento.lang = "es-ES";
+    reconocimiento.interimResults = false;
+    reconocimiento.maxAlternatives = 3;
+    reconocimiento.onstart = function () {
+      escuchando = true;
+      el.voz.textContent = "Escuchando… (pulsa para cancelar)";
+      el.estadoVoz.textContent = "Te escucho. Di el número de la opción.";
+      anunciar("Te escucho. Di el número de la opción.");
+    };
+    reconocimiento.onresult = function (ev) {
+      var frases = [];
+      var res = ev.results[0];
+      for (var i = 0; i < res.length; i++) frases.push(res[i].transcript);
+      var s = escenaActual();
+      var idx = interpretarOpcion(frases, s.choices || []);
+      if (idx >= 0) { elegir(idx); }
+      else {
+        el.estadoVoz.textContent = "He oído «" + frases[0] + "», pero no coincide con ninguna opción. Prueba otra vez diciendo uno, dos o tres.";
+        anunciar(el.estadoVoz.textContent);
+      }
+    };
+    reconocimiento.onerror = function (ev) {
+      var msg = ev && ev.error === "not-allowed" ? "No hay permiso para usar el micrófono." : "No te he entendido. Puedes pulsar la opción.";
+      el.estadoVoz.textContent = msg;
+      anunciar(msg);
+    };
+    reconocimiento.onend = function () {
+      escuchando = false;
+      el.voz.textContent = "Elegir por voz";
+    };
+    try { reconocimiento.start(); } catch (e) { el.estadoVoz.textContent = "No se pudo iniciar el micrófono."; }
+  }
+
+  /* ---------- ajustes ---------- */
+
+  function actualizarAjustes() {
+    el.efectos.textContent = "Efectos de sonido: " + (ajustes.efectos ? "activados" : "desactivados");
+    el.efectos.setAttribute("aria-pressed", ajustes.efectos ? "true" : "false");
+    el.vibracion.textContent = "Vibración: " + (ajustes.vibracion ? "activada" : "desactivada");
+    el.vibracion.setAttribute("aria-pressed", ajustes.vibracion ? "true" : "false");
+    el.pantallaNegra.textContent = "Modo solo audio / pantalla negra: " + (ajustes.pantallaNegra ? "activado" : "desactivado");
+    el.pantallaNegra.setAttribute("aria-pressed", ajustes.pantallaNegra ? "true" : "false");
+    el.capaNegra.hidden = !ajustes.pantallaNegra;
+    if (el.modoVoz) {
+      el.modoVoz.textContent = ajustes.lectorPantalla
+        ? "Voces: modo lector de pantalla (sin voces grabadas)"
+        : "Voces: voces reales de la app";
+      el.modoVoz.setAttribute("aria-pressed", ajustes.lectorPantalla ? "true" : "false");
+    }
+    actualizarBotonVelocidad();
+  }
+
+  /* ---------- carga ---------- */
+
+  function validarBasico(ep) {
+    return ep && ep.scenes && ep.startScene && ep.scenes[ep.startScene] && ep.characters;
+  }
+
+  function prepararInicio() {
+    el.tituloInicio.textContent = "Episodio " + episodio.episodeNumber + ": " + episodio.title;
+    el.sinopsis.textContent = episodio.synopsis || "";
+    var g = leerJSON(CLAVE_PARTIDA);
+    if (g && g.episodeId === episodio.id && g.sceneId && episodio.scenes[g.sceneId]) {
+      el.continuar.hidden = false;
+      el.desdeCero.hidden = false;
+      el.empezar.hidden = true;
+      var s = episodio.scenes[g.sceneId];
+      anunciar(g.finished ? "Ya terminaste este episodio. Puedes continuar para oír el final o empezar desde el principio."
+        : "Tienes una partida guardada en la escena " + (s.title || "") + ". Puedes continuar o empezar desde el principio.");
+    }
+  }
+
+  function usarEpisodio(ep) {
+    if (!validarBasico(ep)) { falloCarga("El episodio no cumple el formato."); return; }
+    episodio = ep;
+    prepararInicio();
+  }
+
+  function falloCarga(motivo) {
+    el.sinopsis.textContent = "No se ha podido cargar la historia (" + motivo + "). Comprueba que existe el archivo historia.json.";
+  }
+
+  function cargarPorRed() {
+    fetch(EPISODIO_URL, { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(usarEpisodio)
+      .catch(function (err) { falloCarga(err && err.message ? err.message : "error de carga"); });
+  }
+
+  function cargar() {
+    var guardados = leerJSON(CLAVE_AJUSTES);
+    if (guardados) {
+      ajustes.efectos = guardados.efectos !== false;
+      ajustes.vibracion = guardados.vibracion !== false;
+      ajustes.velocidad = VELOCIDADES.indexOf(guardados.velocidad) !== -1 ? guardados.velocidad : 1.0;
+      ajustes.pantallaNegra = false; // siempre se abre con pantalla visible
+      ajustes.lectorPantalla = guardados.lectorPantalla === true;
+    }
+    actualizarAjustes();
+    if (reconocimientoDisponible()) el.voz.hidden = false;
+
+    // 1) Copia incrustada (historia/episodio_01.data.js): funciona con doble clic y dentro de Capacitor.
+    if (window.FRECUENCIA3B_EPISODIO) { usarEpisodio(window.FRECUENCIA3B_EPISODIO); return; }
+    // 2) Si no está, se pide el JSON por red (servidor local).
+    cargarPorRed();
+  }
+
+  /* ---------- eventos ---------- */
+
+  function conEpisodio(fn) {
+    return function () {
+      if (!episodio) { anunciar("La historia todavía se está cargando."); return; }
+      contexto(); // desbloquea el audio con el gesto del usuario
+      desbloquearAudio(); // desbloquea el <audio> único en iPhone Safari
+      fn();
+    };
+  }
+
+  el.empezar.addEventListener("click", conEpisodio(function () { empezarDeNuevo(false); }));
+  el.desdeCero.addEventListener("click", conEpisodio(function () { empezarDeNuevo(false); }));
+  el.continuar.addEventListener("click", conEpisodio(continuarPartida));
+  el.repetirEpisodio.addEventListener("click", conEpisodio(function () { empezarDeNuevo(false); }));
+  el.pausa.addEventListener("click", alternarPausa);
+  el.repetir.addEventListener("click", repetirUltima);
+  el.velocidad.addEventListener("click", cambiarVelocidad);
+  el.reiniciar.addEventListener("click", conEpisodio(function () { empezarDeNuevo(true); }));
+  el.voz.addEventListener("click", escucharOpcion);
+
+  if (el.modoVoz) el.modoVoz.addEventListener("click", function () {
+    ajustes.lectorPantalla = !ajustes.lectorPantalla;
+    guardarAjustes();
+    actualizarAjustes();
+    anunciar(ajustes.lectorPantalla
+      ? "Modo lector de pantalla activado. Sin voces grabadas: cada línea se lee con tu lector de pantalla."
+      : "Voces reales de la app activadas.");
+    if (fase === "linea") { pausado = false; reproducirLinea(); }
+  });
+
+  el.efectos.addEventListener("click", function () { ajustes.efectos = !ajustes.efectos; guardarAjustes(); actualizarAjustes(); anunciar(el.efectos.textContent); });
+  el.vibracion.addEventListener("click", function () { ajustes.vibracion = !ajustes.vibracion; guardarAjustes(); actualizarAjustes(); if (ajustes.vibracion) vibrar("light"); anunciar(el.vibracion.textContent); });
+  el.pantallaNegra.addEventListener("click", function () {
+    ajustes.pantallaNegra = !ajustes.pantallaNegra;
+    actualizarAjustes();
+    anunciar(ajustes.pantallaNegra ? "Pantalla negra activada. Toca dos veces para volver a ver la pantalla." : "Pantalla visible.");
+  });
+  el.capaNegra.addEventListener("dblclick", function () { ajustes.pantallaNegra = false; actualizarAjustes(); anunciar("Pantalla visible."); });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && ajustes.pantallaNegra) { ajustes.pantallaNegra = false; actualizarAjustes(); anunciar("Pantalla visible."); }
+  });
+
+  window.addEventListener("pagehide", guardarPartida);
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") guardarPartida(); });
+
+  // Utilidad de prueba (no se usa en la interfaz).
+  window.Frecuencia3B = {
+    interpretarOpcion: interpretarOpcion,
+    obtenerEstado: function () { return JSON.parse(JSON.stringify({ fase: fase, estado: estado, ajustes: ajustes, pausado: pausado })); },
+    audio: function () { return el.audio; }
+  };
+
+  cargar();
+})();
+
+</script>
+</body>
+</html>

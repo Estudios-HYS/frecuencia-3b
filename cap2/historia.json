@@ -1,0 +1,2024 @@
+{
+ "id": "frecuencia3b_cap02",
+ "seriesTitle": "La frecuencia del 3B",
+ "episodeNumber": 2,
+ "title": "La quinta nota",
+ "synopsis": "El día después de la tormenta, Dani vuelve al IES Santa Lucía. La megafonía vuelve a sonar, pero a la canción le falta la quinta nota: la que guarda el nombre de quien se queda. Con Mara, y con Hugo o Alba según lo que pasó ayer, Dani sube hasta un cuarto piso que no debería existir.",
+ "dedication": "Series interactivas en audio",
+ "characters": {
+  "narrador": {
+   "name": "Narradora",
+   "role": "narradora",
+   "voicePitch": 0.9,
+   "voiceRate": 0.95
+  },
+  "dani": {
+   "name": "Dani",
+   "role": "protagonista, 16 años, oído excepcional",
+   "voicePitch": 1.15,
+   "voiceRate": 1
+  },
+  "mara": {
+   "name": "Mara",
+   "role": "mejor amiga de Dani, presenta el pódcast Ecos de Pasillo",
+   "voicePitch": 1.4,
+   "voiceRate": 1.15
+  },
+  "hugo": {
+   "name": "Hugo",
+   "role": "alumno nuevo, callado y misterioso",
+   "voicePitch": 0.7,
+   "voiceRate": 0.88
+  },
+  "voz": {
+   "name": "La voz",
+   "role": "Alba Ríos y las voces de la megafonía",
+   "voicePitch": 0.5,
+   "voiceRate": 0.8
+  }
+ },
+ "startScene": "c2_s01_manana",
+ "scenes": {
+  "c2_s01_manana": {
+   "id": "c2_s01_manana",
+   "title": "La mañana siguiente",
+   "ambience": "Lluvia que no ha parado en toda la noche, vestíbulo del instituto lleno de alumnos, taquillas",
+   "sound": {
+    "apertura": "timbre_instituto",
+    "ambiente": [
+     "lluvia_instituto"
+    ],
+    "campanilla_decision": true,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "narrador",
+     "text": "Veinticuatro de octubre. Siete y media de la mañana. En el IES Santa Lucía sigue lloviendo.",
+     "audio": "audio/c2_s01_manana_00.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "lluvia_instituto",
+       "tipo": "sfx",
+       "nota": "Lluvia continua, presente en la mezcla"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "Tú eres Dani. No has dormido. Llevas los auriculares al cuello, sin música, y escuchas el instituto llenarse.",
+     "audio": "audio/c2_s01_manana_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Ayer subiste al tercer piso. Ayer oíste las cinco notas. Y lo que pasó después depende de lo que decidiste.",
+     "audio": "audio/c2_s01_manana_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "¡Dani! Por fin. Llevo diez minutos buscándote.",
+     "audio": "audio/c2_s01_manana_03.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "pasillo_pasos",
+       "tipo": "sfx",
+       "nota": "Botas de Mara acercándose deprisa"
+      }
+     ]
+    },
+    {
+     "speaker": "dani",
+     "text": "Mara. Dime que tú también te acuerdas de ayer.",
+     "audio": "audio/c2_s01_manana_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "De cada segundo. Ojalá no.",
+     "audio": "audio/c2_s01_manana_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [
+    {
+     "id": "c2_c0_cinta",
+     "label": "Anoche escuché la cinta en mi cuarto",
+     "voiceHint": "Di uno si anoche escuchaste la cinta",
+     "next": "c2_s02a_cinta",
+     "setFlag": "ayer_final_cinta"
+    },
+    {
+     "id": "c2_c0_lista",
+     "label": "Esta mañana Alba estaba en clase",
+     "voiceHint": "Di dos si esta mañana Alba estaba en clase",
+     "next": "c2_s02b_lista",
+     "setFlag": "ayer_final_lista"
+    }
+   ],
+   "next": null,
+   "ending": null
+  },
+  "c2_s02a_cinta": {
+   "id": "c2_s02a_cinta",
+   "title": "La cinta de anoche",
+   "ambience": "Pasillo de taquillas, murmullo de alumnos, lluvia en los ventanales",
+   "sound": {
+    "apertura": "cinta_casete",
+    "ambiente": [
+     "lluvia_instituto"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "dani",
+     "text": "Anoche encontré una cinta en el bolsillo del abrigo. La de Alba. De mil novecientos noventa y seis.",
+     "audio": "audio/c2_s02a_cinta_00.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Mara baja la voz. Por una vez, no saca el móvil.",
+     "audio": "audio/c2_s02a_cinta_01.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Recuerdo del casete: tecla y siseo"
+      }
+     ]
+    },
+    {
+     "speaker": "dani",
+     "text": "Al final de la cinta hay otra voz. La mía. Le digo a Alba que no confíe en Hugo.",
+     "audio": "audio/c2_s02a_cinta_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "¿Tu voz? ¿En una cinta de hace treinta años?",
+     "audio": "audio/c2_s02a_cinta_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Mi voz. Y yo nunca he grabado eso.",
+     "audio": "audio/c2_s02a_cinta_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "hugo",
+     "text": "Buenos días.",
+     "audio": "audio/c2_s02a_cinta_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Hugo está detrás de vosotras. Seco, tranquilo, como si ayer no hubiera pasado nada.",
+     "audio": "audio/c2_s02a_cinta_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "hugo",
+     "text": "¿La has vuelto a oír? Alba dijo que volverías hoy.",
+     "audio": "audio/c2_s02a_cinta_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "¿Cómo sabes lo que dijo Alba?",
+     "audio": "audio/c2_s02a_cinta_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "hugo",
+     "text": "Porque yo también la oí. Una vez. Y hoy he vuelto a por ella.",
+     "audio": "audio/c2_s02a_cinta_09.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "No suena a mentira. Y eso es justo lo que te preocupa.",
+     "audio": "audio/c2_s02a_cinta_10.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Suena el timbre. Cuando os giráis, Hugo ya no está. En su sitio, en el suelo, queda un papel doblado con tu nombre.",
+     "audio": "audio/c2_s02a_cinta_11.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [],
+   "next": "c2_s04_escalera",
+   "ending": null
+  },
+  "c2_s02b_lista": {
+   "id": "c2_s02b_lista",
+   "title": "La chica del pupitre",
+   "ambience": "Aula de primero B antes de clase, sillas, lluvia en los cristales",
+   "sound": {
+    "apertura": "timbre_instituto",
+    "ambiente": [
+     "lluvia_instituto"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "dani",
+     "text": "¿Y Hugo? Esta mañana nadie se acordaba de él.",
+     "audio": "audio/c2_s02b_lista_00.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "Nadie. He preguntado a seis personas. Para todos, Hugo nunca ha existido.",
+     "audio": "audio/c2_s02b_lista_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Entráis en clase. Al fondo, en el pupitre de Hugo, hay una chica. Y solo vosotras la miráis raro.",
+     "audio": "audio/c2_s02b_lista_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "voz",
+     "text": "Hola, Dani. Gracias por volver.",
+     "audio": "audio/c2_s02b_lista_03.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "intercom_estatica",
+       "tipo": "sfx",
+       "nota": "Voz de Alba con un resto de filtro de megafonía, ya casi humana"
+      }
+     ]
+    },
+    {
+     "speaker": "dani",
+     "text": "Alba.",
+     "audio": "audio/c2_s02b_lista_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "voz",
+     "text": "Hugo se quedó en mi sitio. Si nadie entra hoy a por él, el instituto lo olvidará del todo. Yo ya casi no recuerdo su cara.",
+     "audio": "audio/c2_s02b_lista_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Yo sí me acuerdo.",
+     "audio": "audio/c2_s02b_lista_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "voz",
+     "text": "Por eso tienes que ser tú.",
+     "audio": "audio/c2_s02b_lista_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "Perdona, ¿la chica que desapareció hace treinta años nos está pidiendo que volvamos ahí arriba?",
+     "audio": "audio/c2_s02b_lista_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "voz",
+     "text": "Sí. Y esta vez no os voy a dejar solas.",
+     "audio": "audio/c2_s02b_lista_09.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [],
+   "next": "c2_s04_escalera",
+   "ending": null
+  },
+  "c2_s04_escalera": {
+   "id": "c2_s04_escalera",
+   "title": "Cuatro notas y la cadena rota",
+   "ambience": "Escalera norte, cadena metálica, eco, lluvia en la claraboya",
+   "sound": {
+    "apertura": "pasillo_pasos",
+    "ambiente": [
+     "lluvia_instituto"
+    ],
+    "campanilla_decision": true,
+    "motivo_5_notas": true
+   },
+   "lines": [
+    {
+     "speaker": "narrador",
+     "text": "Suena el timbre. Pero nadie entra en clase.",
+     "audio": "audio/c2_s04_escalera_00.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "timbre_instituto",
+       "tipo": "sfx",
+       "nota": "Timbre de entrada"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "En el techo, un chasquido. La megafonía vieja se enciende.",
+     "audio": "audio/c2_s04_escalera_01.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "intercom_estatica",
+       "tipo": "sfx",
+       "nota": "Relé y estática de la megafonía"
+      }
+     ]
+    },
+    {
+     "speaker": "voz",
+     "text": "Atención. Hoy es veinticuatro de octubre. El aula 3B sigue abierta.",
+     "audio": "audio/c2_s04_escalera_02.mp3",
+     "pauseMs": 500,
+     "haptic": "medium",
+     "sfx": [
+      {
+       "cue": "intercom_estatica",
+       "tipo": "sfx",
+       "nota": "Voz filtrada por megafonía"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "¿Eso lo ha oído todo el mundo?",
+     "audio": "audio/c2_s04_escalera_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Los demás siguen hablando, riendo, sacudiéndose la lluvia. Nadie levanta la cabeza.",
+     "audio": "audio/c2_s04_escalera_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Y entonces llegan las cinco notas. Despacio. Como si contaran.",
+     "audio": "audio/c2_s04_escalera_05.mp3",
+     "pauseMs": 500,
+     "haptic": "pulse",
+     "sfx": [
+      {
+       "cue": "motivo_5_notas",
+       "tipo": "musica",
+       "nota": "El motivo de las 5 notas por megafonía, claro y protagonista"
+      }
+     ]
+    },
+    {
+     "speaker": "dani",
+     "text": "Falta una.",
+     "audio": "audio/c2_s04_escalera_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "¿Qué falta?",
+     "audio": "audio/c2_s04_escalera_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Ayer eran cinco notas. Hoy son cuatro. La última no suena.",
+     "audio": "audio/c2_s04_escalera_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Las cuatro notas se repiten. Y en el hueco de la quinta, solo hay estática.",
+     "audio": "audio/c2_s04_escalera_09.mp3",
+     "pauseMs": 500,
+     "haptic": "pulse",
+     "sfx": [
+      {
+       "cue": "motivo_5_notas",
+       "tipo": "musica",
+       "nota": "Solo las cuatro primeras notas; la quinta sustituida por estática"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "Subís a la escalera norte. En el rellano del segundo piso, la cadena está en el suelo. Rota.",
+     "audio": "audio/c2_s04_escalera_10.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cadena",
+       "tipo": "sfx_pendiente",
+       "nota": "Cadena metálica arrastrada por el suelo"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "Ayer estaba cerrada. Lo vi.",
+     "audio": "audio/c2_s04_escalera_11.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "De arriba baja un goteo. Una gota cada dos segundos. Exactos.",
+     "audio": "audio/c2_s04_escalera_12.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "goteo_cubo",
+       "tipo": "sfx",
+       "nota": "Goteo regular del tercer piso"
+      }
+     ]
+    },
+    {
+     "speaker": "dani",
+     "text": "Nos está esperando.",
+     "audio": "audio/c2_s04_escalera_13.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Mara te agarra de la manga. Esta vez no le tiembla la mano. Está enfadada.",
+     "audio": "audio/c2_s04_escalera_14.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "Vale. Subimos. Pero juntas. Y si algo te habla, me lo cuentas.",
+     "audio": "audio/c2_s04_escalera_15.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Te lo cuento.",
+     "audio": "audio/c2_s04_escalera_16.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [
+    {
+     "id": "c2_c1_3b",
+     "label": "Subir directas al aula 3B",
+     "voiceHint": "Di uno para subir al aula 3B",
+     "next": "c2_s05a_aula3b",
+     "setFlag": "subio_al_3b"
+    },
+    {
+     "id": "c2_c1_musica",
+     "label": "Buscar antes el aula de música",
+     "voiceHint": "Di dos para ir antes al aula de música",
+     "next": "c2_s05b_musica",
+     "setFlag": "fue_al_aula_musica"
+    }
+   ],
+   "next": null,
+   "ending": null
+  },
+  "c2_s05a_aula3b": {
+   "id": "c2_s05a_aula3b",
+   "title": "Lo que quedó en la pizarra",
+   "ambience": "Tercer piso en silencio, polvo, puerta del aula 3B, goteo",
+   "sound": {
+    "apertura": "puerta_3b",
+    "ambiente": [
+     "goteo_cubo",
+     "tension_suspense"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "narrador",
+     "text": "El tercer piso huele igual que ayer. A tiza y a papel mojado. La puerta del 3B está entornada.",
+     "audio": "audio/c2_s05a_aula3b_00.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Puerta entornada que cruje"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "Entráis. El calendario sigue en octubre del noventa y seis. Pero la pizarra ya no está limpia.",
+     "audio": "audio/c2_s05a_aula3b_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "Hay algo escrito. Espera, le hago una foto.",
+     "audio": "audio/c2_s05a_aula3b_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Mara te lo lee despacio: La quinta nota la guarda él. Está en la cinta que nunca se rebobinó.",
+     "audio": "audio/c2_s05a_aula3b_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "¿Él? ¿El zumbido de debajo del suelo?",
+     "audio": "audio/c2_s05a_aula3b_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Como respuesta, bajo las baldosas, algo grave se mueve. Muy despacio.",
+     "audio": "audio/c2_s05a_aula3b_05.mp3",
+     "pauseMs": 500,
+     "haptic": "medium",
+     "sfx": [
+      {
+       "cue": "tension_suspense",
+       "tipo": "sfx",
+       "nota": "Zumbido grave bajo el suelo"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "Dani. En la mesa del profesor hay un radiocasete. Y tiene una cinta dentro.",
+     "audio": "audio/c2_s05a_aula3b_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Te acercas. El casete está frío. Y la cinta, tensa, al principio del todo. Nadie la ha rebobinado porque nunca se escuchó.",
+     "audio": "audio/c2_s05a_aula3b_07.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Casete frío sobre la mesa"
+      }
+     ]
+    }
+   ],
+   "choices": [],
+   "next": "c2_s06_cinta",
+   "ending": null
+  },
+  "c2_s05b_musica": {
+   "id": "c2_s05b_musica",
+   "title": "El aula de música",
+   "ambience": "Aula de música vacía, piano, lluvia contra los ventanales",
+   "sound": {
+    "apertura": "puerta_3b",
+    "ambiente": [
+     "lluvia_instituto"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": true
+   },
+   "lines": [
+    {
+     "speaker": "narrador",
+     "text": "El aula de música está al fondo del segundo piso. Huele a madera vieja y a barniz.",
+     "audio": "audio/c2_s05b_musica_00.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "En el centro, el piano. La tapa abierta. Y sobre las teclas, una partitura amarilla.",
+     "audio": "audio/c2_s05b_musica_01.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "papel",
+       "tipo": "sfx_pendiente",
+       "nota": "Partitura que se despliega"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "Es una partitura a mano. Arriba pone: Para quien me oiga. Y hay cinco notas escritas.",
+     "audio": "audio/c2_s05b_musica_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Tócalas.",
+     "audio": "audio/c2_s05b_musica_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Mara pulsa las teclas una a una. Cuatro notas suenan limpias. La quinta tecla baja... y no suena nada.",
+     "audio": "audio/c2_s05b_musica_04.mp3",
+     "pauseMs": 500,
+     "haptic": "pulse",
+     "sfx": [
+      {
+       "cue": "motivo_5_notas",
+       "tipo": "musica",
+       "nota": "Cuatro notas al piano; la quinta tecla muda"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "Está rota.",
+     "audio": "audio/c2_s05b_musica_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "No está rota. Está callada. Escucha.",
+     "audio": "audio/c2_s05b_musica_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Pegas el oído al piano. Dentro, algo vibra muy bajito. Una cinta. Alguien ha metido un casete entre las cuerdas.",
+     "audio": "audio/c2_s05b_musica_07.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Vibración de un casete escondido"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "¿Quién esconde una cinta dentro de un piano?",
+     "audio": "audio/c2_s05b_musica_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Alguien que no quería que la encontrara él.",
+     "audio": "audio/c2_s05b_musica_09.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [],
+   "next": "c2_s06_cinta",
+   "ending": null
+  },
+  "c2_s06_cinta": {
+   "id": "c2_s06_cinta",
+   "title": "La cinta que nunca se rebobinó",
+   "ambience": "Siseo de cinta, mecanismo de casete, lluvia lejana",
+   "sound": {
+    "apertura": "cinta_casete",
+    "ambiente": [
+     "lluvia_instituto"
+    ],
+    "campanilla_decision": true,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "narrador",
+     "text": "Metéis la cinta en el radiocasete de Mara y le dais al play.",
+     "audio": "audio/c2_s06_cinta_00.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Tecla de play y arranque de cinta"
+      }
+     ]
+    },
+    {
+     "speaker": "voz",
+     "text": "Si estás oyendo esto, es veinticuatro de octubre. El día después. Yo soy Alba.",
+     "audio": "audio/c2_s06_cinta_01.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Voz de Alba desde la cinta, con siseo"
+      }
+     ]
+    },
+    {
+     "speaker": "voz",
+     "text": "La canción tiene cinco notas. Las cuatro primeras abren la puerta. La quinta... la quinta es el nombre de quien se queda.",
+     "audio": "audio/c2_s06_cinta_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "¿El nombre?",
+     "audio": "audio/c2_s06_cinta_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "voz",
+     "text": "Él se come los nombres. Por eso nadie se acuerda de los que se quedan. Si recuperas la quinta nota, recuperas el nombre.",
+     "audio": "audio/c2_s06_cinta_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "La cinta sisea. Y luego, muy lejos, una voz de chico.",
+     "audio": "audio/c2_s06_cinta_05.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Siseo"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "Si alguien encuentra esto... me llamo...",
+     "audio": "audio/c2_s06_cinta_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Estática. La frase se corta justo antes del nombre.",
+     "audio": "audio/c2_s06_cinta_07.mp3",
+     "pauseMs": 500,
+     "haptic": "medium",
+     "sfx": [
+      {
+       "cue": "intercom_estatica",
+       "tipo": "sfx",
+       "nota": "Estática que corta la frase"
+      }
+     ]
+    },
+    {
+     "speaker": "dani",
+     "text": "Es Hugo.",
+     "audio": "audio/c2_s06_cinta_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "¿Hugo estuvo aquí? ¿Antes que nosotras?",
+     "audio": "audio/c2_s06_cinta_09.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "voz",
+     "text": "La quinta nota está donde el sonido vuelve. En el cuarto piso.",
+     "audio": "audio/c2_s06_cinta_10.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "El cuarto piso no existe.",
+     "audio": "audio/c2_s06_cinta_11.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "voz",
+     "text": "Eso es lo que él quiere que creáis.",
+     "audio": "audio/c2_s06_cinta_12.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [
+    {
+     "id": "c2_c2_rebobinar",
+     "label": "Rebobinar la cinta y escucharla otra vez",
+     "voiceHint": "Di uno para rebobinar la cinta",
+     "next": "c2_s07a_rebobinar",
+     "setFlag": "rebobino_la_cinta"
+    },
+    {
+     "id": "c2_c2_seguir",
+     "label": "Guardar la cinta y buscar el cuarto piso",
+     "voiceHint": "Di dos para buscar el cuarto piso",
+     "next": "c2_s07b_seguir",
+     "setFlag": "guardo_la_cinta"
+    }
+   ],
+   "next": null,
+   "ending": null
+  },
+  "c2_s07a_rebobinar": {
+   "id": "c2_s07a_rebobinar",
+   "title": "Al revés",
+   "ambience": "Rebobinado de cinta, siseo, tensión",
+   "sound": {
+    "apertura": "cinta_casete",
+    "ambiente": [
+     "tension_suspense"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": true
+   },
+   "lines": [
+    {
+     "speaker": "narrador",
+     "text": "Pulsas el rebobinado. La cinta chilla hacia atrás.",
+     "audio": "audio/c2_s07a_rebobinar_00.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Rebobinado"
+      }
+     ]
+    },
+    {
+     "speaker": "dani",
+     "text": "Otra vez. Desde el principio.",
+     "audio": "audio/c2_s07a_rebobinar_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Le das al play. La misma voz de Alba. Las mismas palabras. Pero al llegar a Hugo, esta vez escuchas con los ojos cerrados.",
+     "audio": "audio/c2_s07a_rebobinar_02.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Play"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "Si alguien encuentra esto... me llamo...",
+     "audio": "audio/c2_s07a_rebobinar_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Y debajo de la estática, escondida, suena una sola nota. La quinta. Grave, larga, triste.",
+     "audio": "audio/c2_s07a_rebobinar_04.mp3",
+     "pauseMs": 600,
+     "haptic": "pulse",
+     "sfx": [
+      {
+       "cue": "motivo_5_notas",
+       "tipo": "musica",
+       "nota": "La quinta nota, sola, escondida bajo la estática"
+      }
+     ]
+    },
+    {
+     "speaker": "dani",
+     "text": "Está ahí. La quinta nota está debajo del ruido.",
+     "audio": "audio/c2_s07a_rebobinar_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "Yo solo oigo estática.",
+     "audio": "audio/c2_s07a_rebobinar_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Pues yo la oigo. Y ahora sé cómo suena lo que tenemos que buscar.",
+     "audio": "audio/c2_s07a_rebobinar_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Guardas la nota en la memoria, como guardas los pasos de cada profesor. Ya no se te va a olvidar.",
+     "audio": "audio/c2_s07a_rebobinar_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [],
+   "next": "c2_s08_cuarto",
+   "ending": null
+  },
+  "c2_s07b_seguir": {
+   "id": "c2_s07b_seguir",
+   "title": "La escalera que sobra",
+   "ambience": "Pasillo del tercer piso, pasos, goteo, puerta que se abre",
+   "sound": {
+    "apertura": "pasillo_pasos",
+    "ambiente": [
+     "goteo_cubo"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "dani",
+     "text": "Guardamos la cinta. Si la rebobinamos, quizá se borre.",
+     "audio": "audio/c2_s07b_seguir_00.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "O quizá no. Pero vale, tú mandas.",
+     "audio": "audio/c2_s07b_seguir_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Salís al pasillo del tercer piso. Y al fondo, donde ayer solo había pared, hay una puerta estrecha.",
+     "audio": "audio/c2_s07b_seguir_02.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Puerta estrecha que aparece"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "Dani. Esa puerta no estaba.",
+     "audio": "audio/c2_s07b_seguir_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "La abres. Detrás hay una escalera muy empinada que sube. Hacia arriba. Donde no debería haber nada.",
+     "audio": "audio/c2_s07b_seguir_04.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Puerta estrecha abriéndose"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "Cuentas los escalones por el eco. Doce. Y arriba, una gota cae cada dos segundos.",
+     "audio": "audio/c2_s07b_seguir_05.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "pasillo_pasos",
+       "tipo": "sfx",
+       "nota": "Pasos en escalera empinada"
+      },
+      {
+       "cue": "goteo_cubo",
+       "tipo": "sfx",
+       "nota": "Goteo arriba"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "El cuarto piso.",
+     "audio": "audio/c2_s07b_seguir_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Existe.",
+     "audio": "audio/c2_s07b_seguir_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [],
+   "next": "c2_s08_cuarto",
+   "ending": null
+  },
+  "c2_s08_cuarto": {
+   "id": "c2_s08_cuarto",
+   "title": "El cuarto piso",
+   "ambience": "Cuarto piso imposible, eco enorme, zumbido grave, goteo",
+   "sound": {
+    "apertura": "tension_suspense",
+    "ambiente": [
+     "tension_suspense",
+     "goteo_cubo"
+    ],
+    "campanilla_decision": true,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "narrador",
+     "text": "El cuarto piso es un pasillo larguísimo. Más largo que el edificio. Tus pasos tardan demasiado en volver.",
+     "audio": "audio/c2_s08_cuarto_00.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "pasillo_pasos",
+       "tipo": "sfx",
+       "nota": "Pasos con eco muy largo"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "Aquí no hay ventanas. Y no se oye la lluvia.",
+     "audio": "audio/c2_s08_cuarto_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "No. Aquí no llueve nunca.",
+     "audio": "audio/c2_s08_cuarto_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "A los lados, puertas. Muchas. Y en cada puerta, una placa con un nombre. Pasas los dedos por una. Las letras están hundidas, gastadas.",
+     "audio": "audio/c2_s08_cuarto_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "Son nombres de alumnos. Mira las fechas. Mil novecientos setenta. Mil novecientos ochenta y cuatro.",
+     "audio": "audio/c2_s08_cuarto_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Y al fondo, una puerta distinta. Sin placa. Solo un número: 3B.",
+     "audio": "audio/c2_s08_cuarto_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Detrás de esa puerta, alguien golpea. Despacio. Tres veces.",
+     "audio": "audio/c2_s08_cuarto_06.mp3",
+     "pauseMs": 500,
+     "haptic": "medium",
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Tres golpes lentos desde dentro"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "¿Dani? ¿Eres tú?",
+     "audio": "audio/c2_s08_cuarto_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [
+    {
+     "id": "c2_c3_abrir",
+     "label": "Abrir la puerta del fondo",
+     "voiceHint": "Di uno para abrir la puerta",
+     "next": "c2_s09a_hugo",
+     "setFlag": "abrio_la_puerta"
+    },
+    {
+     "id": "c2_c3_placas",
+     "label": "Escuchar primero las placas de las puertas",
+     "voiceHint": "Di dos para escuchar las placas",
+     "next": "c2_s09b_placas",
+     "setFlag": "escucho_las_placas"
+    }
+   ],
+   "next": null,
+   "ending": null
+  },
+  "c2_s09a_hugo": {
+   "id": "c2_s09a_hugo",
+   "title": "Detrás de la puerta",
+   "ambience": "Habitación pequeña, zumbido grave, respiración",
+   "sound": {
+    "apertura": "puerta_3b",
+    "ambiente": [
+     "tension_suspense"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "narrador",
+     "text": "Empujas la puerta. No está cerrada con llave. Está cerrada por dentro.",
+     "audio": "audio/c2_s09a_hugo_00.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Puerta empujada"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "No abras del todo. Si abres del todo, él entra.",
+     "audio": "audio/c2_s09a_hugo_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Hugo. Estoy aquí.",
+     "audio": "audio/c2_s09a_hugo_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "hugo",
+     "text": "Lo sé. Te he oído subir. Cuentas los escalones en voz baja, ¿lo sabías?",
+     "audio": "audio/c2_s09a_hugo_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "Hugo, si te quedas aquí, el instituto te va a olvidar. Como a los nombres de esas puertas.",
+     "audio": "audio/c2_s09a_hugo_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "hugo",
+     "text": "Lo sé. Aquí se oye cómo te olvidan. Es como un goteo. Cada gota, alguien más.",
+     "audio": "audio/c2_s09a_hugo_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Y entonces lo oyes tú también. Un goteo lento. Y cada gota se lleva algo.",
+     "audio": "audio/c2_s09a_hugo_06.mp3",
+     "pauseMs": 500,
+     "haptic": "pulse",
+     "sfx": [
+      {
+       "cue": "goteo_cubo",
+       "tipo": "sfx",
+       "nota": "Goteo lento que se lleva los recuerdos"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "La quinta nota está aquí dentro, conmigo. Pero si salgo yo, entra él. Y si entra él, sale con tu nombre.",
+     "audio": "audio/c2_s09a_hugo_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [],
+   "next": "c2_s10_voz",
+   "ending": null
+  },
+  "c2_s09b_placas": {
+   "id": "c2_s09b_placas",
+   "title": "Los nombres gastados",
+   "ambience": "Pasillo de puertas, susurros muy bajos, zumbido",
+   "sound": {
+    "apertura": "tension_suspense",
+    "ambiente": [
+     "tension_suspense"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "dani",
+     "text": "Espera. Antes de abrir, quiero escuchar.",
+     "audio": "audio/c2_s09b_placas_00.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Cierras los ojos. Y las puertas empiezan a sonar. Detrás de cada una, un susurro. Un nombre repetido, bajito, para no olvidarlo.",
+     "audio": "audio/c2_s09b_placas_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Recorres el pasillo con la mano en la pared. Los susurros son de chicos y chicas. Todos jóvenes. Todos esperando.",
+     "audio": "audio/c2_s09b_placas_02.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "pasillo_pasos",
+       "tipo": "sfx",
+       "nota": "Pasos lentos junto a las puertas"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "¿Qué oyes?",
+     "audio": "audio/c2_s09b_placas_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Gente. Mucha gente. Dicen su nombre una y otra vez.",
+     "audio": "audio/c2_s09b_placas_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Y en una puerta, casi al final, un susurro que conoces.",
+     "audio": "audio/c2_s09b_placas_05.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "tension_suspense",
+       "tipo": "sfx",
+       "nota": "Susurro cercano"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "Hugo Ferrer. Hugo Ferrer. Hugo Ferrer.",
+     "audio": "audio/c2_s09b_placas_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Hugo está aquí. En esta puerta, no en la del fondo.",
+     "audio": "audio/c2_s09b_placas_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "¿Y quién golpea en la del fondo?",
+     "audio": "audio/c2_s09b_placas_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Los golpes vuelven. Tres. Despacio. Y la voz que te llama ya no suena exactamente como Hugo.",
+     "audio": "audio/c2_s09b_placas_09.mp3",
+     "pauseMs": 500,
+     "haptic": "medium",
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Tres golpes lentos"
+      }
+     ]
+    }
+   ],
+   "choices": [],
+   "next": "c2_s10_voz",
+   "ending": null
+  },
+  "c2_s10_voz": {
+   "id": "c2_s10_voz",
+   "title": "Quién dice tu nombre",
+   "ambience": "Cuarto piso, estática, zumbido grave que habla",
+   "sound": {
+    "apertura": "intercom_estatica",
+    "ambiente": [
+     "tension_suspense",
+     "intercom_estatica"
+    ],
+    "campanilla_decision": true,
+    "motivo_5_notas": false
+   },
+   "lines": [
+    {
+     "speaker": "narrador",
+     "text": "En el techo del cuarto piso hay un altavoz. Viejo, igual que los de abajo. Se enciende.",
+     "audio": "audio/c2_s10_voz_00.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "intercom_estatica",
+       "tipo": "sfx",
+       "nota": "Megafonía del cuarto piso"
+      }
+     ]
+    },
+    {
+     "speaker": "voz",
+     "text": "Dani. No abras. Esa voz no es la que crees.",
+     "audio": "audio/c2_s10_voz_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "¿Alba?",
+     "audio": "audio/c2_s10_voz_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "voz",
+     "text": "Soy yo. Él usa las voces de los que se quedan. Por eso suena como Hugo.",
+     "audio": "audio/c2_s10_voz_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Bajo el suelo, el zumbido grave sube hasta hacerse palabra.",
+     "audio": "audio/c2_s10_voz_04.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "tension_suspense",
+       "tipo": "sfx",
+       "nota": "Zumbido grave que se convierte en voz"
+      }
+     ]
+    },
+    {
+     "speaker": "voz",
+     "text": "Daniela. Quédate tú. Y él podrá irse.",
+     "audio": "audio/c2_s10_voz_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "No me llames así.",
+     "audio": "audio/c2_s10_voz_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Mara te busca la mano. La encuentra.",
+     "audio": "audio/c2_s10_voz_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "Dani. Tú eres la que oye. Pero esta vez decidimos juntas. ¿Qué hacemos?",
+     "audio": "audio/c2_s10_voz_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [
+    {
+     "id": "c2_c4_nota",
+     "label": "Cantar la quinta nota para devolverle su nombre a Hugo",
+     "voiceHint": "Di uno para cantar la quinta nota",
+     "next": "c2_s11_final_nota",
+     "setFlag": "canto_la_quinta_nota"
+    },
+    {
+     "id": "c2_c4_nombre",
+     "label": "Decir en voz alta el nombre de Hugo para que no lo olviden",
+     "voiceHint": "Di dos para decir el nombre de Hugo",
+     "next": "c2_s12_final_nombre",
+     "setFlag": "dijo_el_nombre"
+    },
+    {
+     "id": "c2_c4_trato",
+     "label": "Aceptar el trato y quedarte en lugar de Hugo",
+     "voiceHint": "Di tres para aceptar el trato",
+     "next": "c2_s13_final_trato",
+     "setFlag": "acepto_el_trato"
+    }
+   ],
+   "next": null,
+   "ending": null
+  },
+  "c2_s11_final_nota": {
+   "id": "c2_s11_final_nota",
+   "title": "La quinta nota",
+   "ambience": "Cuarto piso, motivo completo de cinco notas, puertas que se abren",
+   "sound": {
+    "apertura": "tension_suspense",
+    "ambiente": [
+     "tension_suspense"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": true
+   },
+   "lines": [
+    {
+     "speaker": "dani",
+     "text": "Mara, tapa los oídos. Y no digas mi nombre.",
+     "audio": "audio/c2_s11_final_nota_00.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Respiras. Y cantas. Las cuatro notas que sonaban ayer. Y después, la quinta. La que llevas guardada en el oído.",
+     "audio": "audio/c2_s11_final_nota_01.mp3",
+     "pauseMs": 500,
+     "haptic": "pulse",
+     "sfx": [
+      {
+       "cue": "motivo_5_notas",
+       "tipo": "musica",
+       "nota": "Dani canta el motivo completo: vuelve la quinta nota"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "Las cinco notas llenan el pasillo. Por primera vez, enteras.",
+     "audio": "audio/c2_s11_final_nota_02.mp3",
+     "pauseMs": 600,
+     "haptic": "pulse",
+     "sfx": [
+      {
+       "cue": "motivo_5_notas",
+       "tipo": "musica",
+       "nota": "Motivo completo de las 5 notas, pleno y protagonista"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "Las puertas de los lados empiezan a abrirse. Una. Otra. Otra más.",
+     "audio": "audio/c2_s11_final_nota_03.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Puertas que se abren una tras otra"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "Y los susurros dejan de susurrar. Dicen sus nombres en voz alta.",
+     "audio": "audio/c2_s11_final_nota_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "hugo",
+     "text": "Hugo Ferrer.",
+     "audio": "audio/c2_s11_final_nota_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Hugo Ferrer. Te oigo.",
+     "audio": "audio/c2_s11_final_nota_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "La puerta correcta se abre. Hugo sale, pálido, con el walkman de Alba apretado contra el pecho. Mara lo abraza antes de que se caiga.",
+     "audio": "audio/c2_s11_final_nota_07.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Puerta correcta abriéndose"
+      },
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Walkman contra el pecho"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "Me has devuelto el nombre.",
+     "audio": "audio/c2_s11_final_nota_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Bajo el suelo, el zumbido grita. Pero ya no puede tapar cinco notas.",
+     "audio": "audio/c2_s11_final_nota_09.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Bajáis corriendo. Y al salir al patio, la lluvia os empapa. Lluvia de verdad.",
+     "audio": "audio/c2_s11_final_nota_10.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "lluvia_instituto",
+       "tipo": "sfx",
+       "nota": "Lluvia real en el patio"
+      }
+     ]
+    },
+    {
+     "speaker": "mara",
+     "text": "Estamos todos. Estamos todos, Dani.",
+     "audio": "audio/c2_s11_final_nota_11.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Todos. Menos una cosa. En tu bolsillo, el móvil vibra. Una nota de voz. Sin número.",
+     "audio": "audio/c2_s11_final_nota_12.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "vibracion_movil",
+       "tipo": "sfx_pendiente",
+       "nota": "Vibración del móvil"
+      }
+     ]
+    },
+    {
+     "speaker": "voz",
+     "text": "Gracias por devolverle el nombre, Dani. Ahora escucha bien. La quinta nota era la mía. Y alguien tiene que cantarla desde dentro.",
+     "audio": "audio/c2_s11_final_nota_13.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "filtro_movil",
+       "tipo": "tratamiento",
+       "nota": "Nota de voz filtrada"
+      }
+     ]
+    }
+   ],
+   "choices": [],
+   "next": null,
+   "ending": {
+    "id": "final_nota",
+    "title": "La quinta nota",
+    "summary": "Dani canta el motivo completo y devuelve su nombre a Hugo, que sale del cuarto piso. Pero la quinta nota era la de Alba, y alguien tiene que cantarla desde dentro.",
+    "cliffhanger": "Alba ha pagado el precio de salvar a Hugo. En el Capítulo 3, Dani tendrá que encontrar la manera de sacarla sin perder a nadie más."
+   }
+  },
+  "c2_s12_final_nombre": {
+   "id": "c2_s12_final_nombre",
+   "title": "Decir su nombre",
+   "ambience": "Cuarto piso, nombres dichos en voz alta, zumbido que retrocede",
+   "sound": {
+    "apertura": "tension_suspense",
+    "ambiente": [
+     "tension_suspense"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": true
+   },
+   "lines": [
+    {
+     "speaker": "dani",
+     "text": "Hugo Ferrer.",
+     "audio": "audio/c2_s12_final_nombre_00.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Lo dices alto. El pasillo lo repite, más bajo.",
+     "audio": "audio/c2_s12_final_nombre_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "¡Hugo Ferrer! ¡Está en primero B! ¡Se sienta al fondo!",
+     "audio": "audio/c2_s12_final_nombre_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Hugo Ferrer. Llegó hace una semana. Sabe demasiado. Y se quedó para que saliéramos nosotras.",
+     "audio": "audio/c2_s12_final_nombre_03.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Cada vez que decís su nombre, el zumbido grave retrocede un poco. Como si las palabras le quemaran.",
+     "audio": "audio/c2_s12_final_nombre_04.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "tension_suspense",
+       "tipo": "sfx",
+       "nota": "El zumbido retrocede"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "Sigo aquí. Sigo aquí.",
+     "audio": "audio/c2_s12_final_nombre_05.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "La puerta donde está Hugo se abre sola. Él sale, temblando, y os mira como si llevara años sin ver a nadie.",
+     "audio": "audio/c2_s12_final_nombre_06.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "La puerta de Hugo se abre"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "No dejéis de decirlo. Por favor.",
+     "audio": "audio/c2_s12_final_nombre_07.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Bajáis los tres, repitiendo su nombre en cada escalón. Doce escalones. Doce veces Hugo.",
+     "audio": "audio/c2_s12_final_nombre_08.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "pasillo_pasos",
+       "tipo": "sfx",
+       "nota": "Bajada de escaleras"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "En el patio, la lluvia. Y en la puerta del instituto, la conserje os mira extrañada.",
+     "audio": "audio/c2_s12_final_nombre_09.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "lluvia_instituto",
+       "tipo": "sfx",
+       "nota": "Lluvia en el patio"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "Al día siguiente, en la lista de clase, vuelve a poner Hugo Ferrer. Mara llora de alegría. Tú no.",
+     "audio": "audio/c2_s12_final_nombre_10.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Mara. Léeme mi nombre.",
+     "audio": "audio/c2_s12_final_nombre_11.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Mara se queda callada. Pasa el dedo por la pantalla. Y donde ayer ponía tu nombre, ahora hay un hueco.",
+     "audio": "audio/c2_s12_final_nombre_12.mp3",
+     "pauseMs": 600,
+     "haptic": "medium",
+     "sfx": [
+      {
+       "cue": "motivo_5_notas",
+       "tipo": "musica",
+       "nota": "Las 5 notas, lejanas, desde la megafonía"
+      }
+     ]
+    }
+   ],
+   "choices": [],
+   "next": null,
+   "ending": {
+    "id": "final_nombre",
+    "title": "El nombre que falta",
+    "summary": "Dani y Mara dicen en voz alta el nombre de Hugo hasta arrancarlo del olvido. Hugo vuelve a la lista de clase, pero el nombre de Dani ha desaparecido de ella.",
+    "cliffhanger": "El instituto empieza a olvidar a Dani. En el Capítulo 3, tendrá que recuperar su propio nombre antes de que nadie recuerde que existió."
+   }
+  },
+  "c2_s13_final_trato": {
+   "id": "c2_s13_final_trato",
+   "title": "El trato",
+   "ambience": "Cuarto piso en silencio, puerta que se cierra, lluvia muy lejana",
+   "sound": {
+    "apertura": "puerta_3b",
+    "ambiente": [
+     "tension_suspense"
+    ],
+    "campanilla_decision": false,
+    "motivo_5_notas": true
+   },
+   "lines": [
+    {
+     "speaker": "dani",
+     "text": "Vale. Me quedo yo.",
+     "audio": "audio/c2_s13_final_trato_00.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "mara",
+     "text": "¡No! ¡Dani, no!",
+     "audio": "audio/c2_s13_final_trato_01.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "dani",
+     "text": "Hugo se quedó por nosotras. Me toca.",
+     "audio": "audio/c2_s13_final_trato_02.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "La puerta del fondo se abre. Sale Hugo, despacio, sin mirar atrás. Al pasar a tu lado, te deja algo en la mano. El walkman.",
+     "audio": "audio/c2_s13_final_trato_03.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Puerta del fondo"
+      },
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Walkman entregado"
+      }
+     ]
+    },
+    {
+     "speaker": "hugo",
+     "text": "No lo aceptes del todo. Escucha. Siempre escucha.",
+     "audio": "audio/c2_s13_final_trato_04.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Mara intenta agarrarte. Hugo tira de ella hacia la escalera. Sus pasos se alejan. Y la puerta se cierra detrás de ti.",
+     "audio": "audio/c2_s13_final_trato_05.mp3",
+     "pauseMs": 500,
+     "haptic": "medium",
+     "sfx": [
+      {
+       "cue": "pasillo_pasos",
+       "tipo": "sfx",
+       "nota": "Pasos que se alejan"
+      },
+      {
+       "cue": "puerta_3b",
+       "tipo": "sfx",
+       "nota": "Puerta que se cierra"
+      }
+     ]
+    },
+    {
+     "speaker": "narrador",
+     "text": "Silencio. Aquí no llueve nunca.",
+     "audio": "audio/c2_s13_final_trato_06.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Pulsas el play del walkman.",
+     "audio": "audio/c2_s13_final_trato_07.mp3",
+     "pauseMs": 350,
+     "haptic": null,
+     "sfx": [
+      {
+       "cue": "cinta_casete",
+       "tipo": "sfx",
+       "nota": "Play del walkman"
+      }
+     ]
+    },
+    {
+     "speaker": "voz",
+     "text": "Dani. Si estás oyendo esto, es que te has quedado. No pasa nada. Yo también me quedé.",
+     "audio": "audio/c2_s13_final_trato_08.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Es Alba. Pero no desde fuera. Desde aquí. A tu lado.",
+     "audio": "audio/c2_s13_final_trato_09.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "voz",
+     "text": "Él cree que ha ganado un nombre. Pero tú oyes cosas que él no oye. Y hay una salida. Está detrás de la última puerta.",
+     "audio": "audio/c2_s13_final_trato_10.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    },
+    {
+     "speaker": "narrador",
+     "text": "Al fondo del pasillo, una puerta que antes no estaba. Y detrás, muy bajito, cinco notas. Enteras.",
+     "audio": "audio/c2_s13_final_trato_11.mp3",
+     "pauseMs": 600,
+     "haptic": "pulse",
+     "sfx": [
+      {
+       "cue": "motivo_5_notas",
+       "tipo": "musica",
+       "nota": "Las 5 notas enteras detrás de la última puerta"
+      }
+     ]
+    },
+    {
+     "speaker": "voz",
+     "text": "Pero para abrirla, alguien de fuera tiene que acordarse de ti. Y decir tu nombre.",
+     "audio": "audio/c2_s13_final_trato_12.mp3",
+     "pauseMs": 350,
+     "haptic": null
+    }
+   ],
+   "choices": [],
+   "next": null,
+   "ending": {
+    "id": "final_trato",
+    "title": "La que se queda",
+    "summary": "Dani acepta el trato y se queda en el cuarto piso para que Hugo salga. Dentro encuentra a Alba, y las dos oyen las cinco notas enteras detrás de una última puerta.",
+    "cliffhanger": "La salida existe, pero solo se abre si alguien de fuera dice el nombre de Dani. En el Capítulo 3, Mara y Hugo tendrán que encontrarla antes de que el instituto la olvide."
+   }
+  }
+ },
+ "production": {
+  "version": "maqueta_guion",
+  "estado": "Guion del Capítulo 2 para maqueta; sin voces generadas",
+  "idioma": "Castellano de España en todas las voces",
+  "continuidad": "La primera decisión elige el final del Capítulo 1 desde el que se continúa: la cinta (final_cinta) o la lista (final_lista). Las dos ramas se unen en c2_s03_aviso.",
+  "regla_onomatopeyas": "Ninguna onomatopeya se lee en voz alta; cada sonido va como cue en sfx",
+  "reparto": {
+   "narrador": {
+    "voz": "Sofía",
+    "voice_id": "RrEQHwbMIvoa9O0J5xAW"
+   },
+   "dani": {
+    "voz": "Matilda Paz",
+    "voice_id": null
+   },
+   "mara": {
+    "voz": "Candela",
+    "voice_id": null,
+    "tratamiento": "filtro_movil"
+   },
+   "hugo": {
+    "voz": "Álvaro",
+    "voice_id": "3xATW5paiEuC6JI5e3fg"
+   },
+   "voz": {
+    "alias": "la_voz",
+    "voz": "pendiente",
+    "voice_id": null,
+    "tratamiento": "filtro_megafonia",
+    "nota": "Alba y la megafonía; pendiente elegir voz castellana limpia. Cuando Alba habla en persona (c2_s02b_lista) el filtro es más ligero."
+   }
+  }
+ }
+}
